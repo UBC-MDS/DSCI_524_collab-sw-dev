@@ -63,111 +63,87 @@
     "text": "Lecture 8:\nBy the end of this lecture, students should be able to: - Explain who owns the copyright of code they write in a give situation, and why - Choose an appropriate license for software (i.e., packages or analysis code) - Choose an appropriate license for your non-software materials"
   },
   {
-    "objectID": "release/milestone1/milestone1.html",
-    "href": "release/milestone1/milestone1.html",
-    "title": "Milestone 1",
+    "objectID": "release/label_prs/label_prs.html",
+    "href": "release/label_prs/label_prs.html",
+    "title": "Find & label pull requests",
     "section": "",
-    "text": "During this course you will work collaboratively in assigned teams of four to develop a Python software package. Your package could contain functions that: - are entirely new to the R or Python ecosystem or - improve upon pre-existing functions in either language or - re-implement existing code/functions that you wish to deepen your understanding of (e.g., in a past year one student decided to write a linear regression package from scratch).\nAt the end of this project, these packages should: - contain at least 4 useful functions (depending upon your team size, there should be at minimum one function per team member) that handle errors gracefully - be well documented - have unit and integration tests - use GitHub actions for continuous integration (with a passing build stamp in the README) - have a Software Licence that describes how you will permit others to use your work - have a code of conduct document that describes behavioural expectations of team interactions - have a contributions document that outlines how the team will work together (expected workflow practices) - have a Git history that demonstrates the proposed workflow in the CONTRIBUTING.md file was followed and that all group members contributed equally - demonstrate the GitHub issues were used effectively for project communication, organization and management (e.g., GitHub milestones and project boards should be used)",
+    "text": "Note\n\n\n\nInstructions are coming soon.\n\n\nIn this individual assignment, you find pull requests and label each one as thoughtful and helpful, or not. It is worth 5% of your course grade.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Milestone 1"
+      "Week 1",
+      "Find & label PRs"
     ]
   },
   {
-    "objectID": "release/milestone1/milestone1.html#overall-project-summary",
-    "href": "release/milestone1/milestone1.html#overall-project-summary",
-    "title": "Milestone 1",
+    "objectID": "release/r_tutorial/r_tutorial.html",
+    "href": "release/r_tutorial/r_tutorial.html",
+    "title": "R package tutorial (bonus)",
     "section": "",
-    "text": "During this course you will work collaboratively in assigned teams of four to develop a Python software package. Your package could contain functions that: - are entirely new to the R or Python ecosystem or - improve upon pre-existing functions in either language or - re-implement existing code/functions that you wish to deepen your understanding of (e.g., in a past year one student decided to write a linear regression package from scratch).\nAt the end of this project, these packages should: - contain at least 4 useful functions (depending upon your team size, there should be at minimum one function per team member) that handle errors gracefully - be well documented - have unit and integration tests - use GitHub actions for continuous integration (with a passing build stamp in the README) - have a Software Licence that describes how you will permit others to use your work - have a code of conduct document that describes behavioural expectations of team interactions - have a contributions document that outlines how the team will work together (expected workflow practices) - have a Git history that demonstrates the proposed workflow in the CONTRIBUTING.md file was followed and that all group members contributed equally - demonstrate the GitHub issues were used effectively for project communication, organization and management (e.g., GitHub milestones and project boards should be used)",
+    "text": "This optional individual assignment gives you practice packaging software in R, by following a tutorial to create a toy/practice package. It is a bonus worth 1% of your course grade, graded for completion.\n\nRead through and follow the instructions in The Whole Game to create a toy/practice package in the R programming language. Push all your work to GitHub.com in a repository under your personal username.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Milestone 1"
+      "Week 4",
+      "R package tutorial (bonus)"
     ]
   },
   {
-    "objectID": "release/milestone1/milestone1.html#milestone-1-summary",
-    "href": "release/milestone1/milestone1.html#milestone-1-summary",
-    "title": "Milestone 1",
-    "section": "Milestone 1 summary",
-    "text": "Milestone 1 summary\nIn this milestone, you will:\n\nDraft a team work contract\nChoose a topic for your software package\nCreate project structure for the software package\nWrite function specifications and documentation\nManage issues professionally",
+    "objectID": "release/r_tutorial/r_tutorial.html#package-software-in-r",
+    "href": "release/r_tutorial/r_tutorial.html#package-software-in-r",
+    "title": "R package tutorial (bonus)",
+    "section": "",
+    "text": "This optional individual assignment gives you practice packaging software in R, by following a tutorial to create a toy/practice package. It is a bonus worth 1% of your course grade, graded for completion.\n\nRead through and follow the instructions in The Whole Game to create a toy/practice package in the R programming language. Push all your work to GitHub.com in a repository under your personal username.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Milestone 1"
+      "Week 4",
+      "R package tutorial (bonus)"
     ]
   },
   {
-    "objectID": "release/milestone1/milestone1.html#resources-to-help-you-on-your-way",
-    "href": "release/milestone1/milestone1.html#resources-to-help-you-on-your-way",
-    "title": "Milestone 1",
-    "section": "Resources to help you on your way:",
-    "text": "Resources to help you on your way:\n\nPython Packages book\nPytest docs\npasswordler Python package\n\n\n1. Draft a team work contract\nSimilar to what you did in DSCI 522, create a team-work contract. The contract should outline how you are committed to work together so that you are accountable to one another. Again, you may start with your team contract document from 522 and adapt it for your new team. It is a fairly personal document and please do not push it into your public repositories.\n\nIn writing this, we recommend reflecting on what went well and what didn’t go well in your last group project, and incorporating new ways of working in this team work contract to improve your group project experience this block.\n\n\n\n2. Choose a topic for your software package\nAs a team, collaboratively come up with a topic for your software package.\n\n\n3. Create project structure for the software package\n\nCreate the project structure for your software package, and push it as a public repository in the UBC-MDS organization on Github.com. There is a quickstart guide for setting up the structure for Python project, you can find it here. This time when you are prompted as whether to include GitHub Actions, say yes! In particular, choose option 3 (build + deploy).\nThe name of the repository should be relevant to the package/project topics.\nDuring project creation, you will be prompted to pick a license and for now choose the MIT license. You may change it later when you learn more about licenses.\nOnce the projects have been created, add a section to the README.md file called ## Contributors and listing the contributors’ names there (i.e., the names of the members of your student team).\nEdit CONDUCT.md to include the code of conduct for contributing to your project. The intention behind creating this file is fostering a healthy and positive work dynamic. Recall that you already have done something similar in DSCI 522, and you can start with that document and adapt it for your new team. Note that when you create the project structure with the methods above, a default version of this file will be created. You may choose to use it or adapt it with appropriate attributions.\nAgree upon a collaboration strategy that describes how you will work together on this project (e.g., GitHub flow and edit CONTRIBUTING.md to reflect your strategy. Again, there will be a default version of this file. You can use it as is or adapt it with appropriate attribution. Here are some example CONTRIBUTING.md files for your reference.\n\nSoftware Carpentry CONTRIBUTING.md\nfactory_bot_rails CONTRIBUTING.md\nmoby CONTRIBUTING.md\n\nOutline the package you would like to build in the README.md file. In particular, your README.md should contain:\n\na summary paragraph that describes the project at a high level\na bulleted list of the functions (and datasets if applicable) that will be included in the package (this should be a 1-2 sentence description for each function/dataset)\na paragraph describing where your packages fit into the Python ecosystem (are there any other Python packages that have the same/similar functionality? Provide links to any that do. If none exist, then clearly state this as well).\n\n\n\n\n4. Write function specifications and documentation\nFor this milestone you will write function documentation that will serve as specifications (e.g., a function definition with function and argument names), but you will NOT write any code for your package functions. Specifically, set-up empty functions (with appropriate function names) containing no code in the files where you will eventually write code. Write function documentation (e.g., complete docstrings). These are the functions you wrote about in your README.md file.\n\nNote: for your Python packages, because you have not written code or tests yet there will be many checks from the .github/workflows/*.yml file(s) that do not pass at this stage. This is fine and you can ignore them for now. We will work to have these checks pass in later milestones.\n\n\n\n5. Manage issues professionally\nManage issues effectively through project boards and milestones, make it clear who is responsible for what and what project milestone each task is associated with. In particular, create an issue for each function in the package. Each of these issues must be assigned to a single person on the team. We want all of you to get coding experience in the project and each team member should be responsible for a package function. So if you are a team of four, you’ll be writing four functions for your package and if you are a team of three, you will be writing three functions for your package.\nTo ensure the TA’s can grade your project board, change the visibility from the default private setting to the public setting. To change the visibility of the project board do the following:\n\nGo to the project board and click on the three vertical dots on the right-hand side of the board and select settings\nScroll to the bottom of the Settings page to the “Danger zone” and under visibility select “Public”.",
-    "crumbs": [
-      "Textbook",
-      "Assessments",
-      "Milestone 1"
-    ]
-  },
-  {
-    "objectID": "release/milestone1/milestone1.html#submission-instructions",
-    "href": "release/milestone1/milestone1.html#submission-instructions",
-    "title": "Milestone 1",
+    "objectID": "release/r_tutorial/r_tutorial.html#submission-instructions",
+    "href": "release/r_tutorial/r_tutorial.html#submission-instructions",
+    "title": "R package tutorial (bonus)",
     "section": "Submission Instructions",
-    "text": "Submission Instructions\nYou will submit a PDF to Gradescope for milestone 1 that includes:\n\nthe URL of your software package’s GitHub.com repository\nthe URL of a GitHub release of your software package’s GitHub.com repository\na copy of your teamwork contract\n\n\nCreating a release on GitHub.com\nJust before you submit the milestone 1, create a release on your project repository on GitHub and name it exactly 0.0.1 (how to create a release). This release allows us and you to easily jump to the state of your repository at the time of submission for grading puroposes, while you continue to work on your project for the next milestone.",
+    "text": "Submission Instructions\nYou will submit a PDF to Gradescope for this individual assignment that includes:\n\nthe URL of the GitHub.com repository containing your toy/practice package in the R programming language",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Milestone 1"
+      "Week 4",
+      "R package tutorial (bonus)"
     ]
   },
   {
-    "objectID": "release/milestone1/milestone1.html#expectations",
-    "href": "release/milestone1/milestone1.html#expectations",
-    "title": "Milestone 1",
-    "section": "Expectations",
-    "text": "Expectations\n\nEveryone should contribute equally to all aspects of the project (e.g., code, writing, project management). This should be evidenced by a roughly equal number of commits, pull request reviews and participation in communication via GitHub issues.\nAfter the repository is set-up, each group member should work in a GitHub flow workflow; where they create branches for each feature or fix, which are reviewed and critiqued by at least one other teammate before the the pull request is accepted.\nYou should be committing to git and pushing to GitHub.com every time you work on this project.\nGit commit messages should be meaningful. These will be marked. It’s OK if one or two are less meaningful, but most should be.\nUse GitHub for project-related communication.\n\nUse GitHub issues to communicate with team mates (as opposed to email or Slack).\nCreate project boards using GitHub and link tasks to issues.\nCreate GitHub milestones to group related issues. In particular, make a milestone for this milestone called milestone1 and put all the relevant issues linked to it.\n\nUse proper grammar and full sentences throughout the project, especially in your README.",
-    "crumbs": [
-      "Textbook",
-      "Assessments",
-      "Milestone 1"
-    ]
-  },
-  {
-    "objectID": "release/individual_assignment/individual_assignment.html",
-    "href": "release/individual_assignment/individual_assignment.html",
-    "title": "Individual assignment",
+    "objectID": "release/python_tutorial/python_tutorial.html",
+    "href": "release/python_tutorial/python_tutorial.html",
+    "title": "Python package tutorial",
     "section": "",
-    "text": "This assignment will provide practice packing software in both the R and Python languages. Specifically you will follow two tutorials to create toy/practice packages, one in each of the software languages. This will help prepare you to work on and complete your group project for this course.\n\nRead through and follow the instructions in How to package a Python to create a toy/practice package in the Python programming language. Note - you only need to publish your package to TestPyPI, not PyPI. Push all your work to GitHub.com in a repository under your personal username.\nRead through and follow the instructions in The Whole Game to create a toy/practice package in the R programming language. Push all your work to GitHub.com in a repository under your personal username.",
+    "text": "This individual assignment gives you practice packaging software in Python, by following a tutorial to create a toy/practice package. It prepares you to work on your group project for this course. It is graded for completion.\n\nRead through and follow the instructions in How to package a Python to create a toy/practice package in the Python programming language. Note - you only need to publish your package to TestPyPI, not PyPI. Push all your work to GitHub.com in a repository under your personal username.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Individual assignment"
+      "Week 1",
+      "Python package tutorial"
     ]
   },
   {
-    "objectID": "release/individual_assignment/individual_assignment.html#package-software-in-r-and-python",
-    "href": "release/individual_assignment/individual_assignment.html#package-software-in-r-and-python",
-    "title": "Individual assignment",
+    "objectID": "release/python_tutorial/python_tutorial.html#package-software-in-python",
+    "href": "release/python_tutorial/python_tutorial.html#package-software-in-python",
+    "title": "Python package tutorial",
     "section": "",
-    "text": "This assignment will provide practice packing software in both the R and Python languages. Specifically you will follow two tutorials to create toy/practice packages, one in each of the software languages. This will help prepare you to work on and complete your group project for this course.\n\nRead through and follow the instructions in How to package a Python to create a toy/practice package in the Python programming language. Note - you only need to publish your package to TestPyPI, not PyPI. Push all your work to GitHub.com in a repository under your personal username.\nRead through and follow the instructions in The Whole Game to create a toy/practice package in the R programming language. Push all your work to GitHub.com in a repository under your personal username.",
+    "text": "This individual assignment gives you practice packaging software in Python, by following a tutorial to create a toy/practice package. It prepares you to work on your group project for this course. It is graded for completion.\n\nRead through and follow the instructions in How to package a Python to create a toy/practice package in the Python programming language. Note - you only need to publish your package to TestPyPI, not PyPI. Push all your work to GitHub.com in a repository under your personal username.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Individual assignment"
+      "Week 1",
+      "Python package tutorial"
     ]
   },
   {
-    "objectID": "release/individual_assignment/individual_assignment.html#submission-instructions",
-    "href": "release/individual_assignment/individual_assignment.html#submission-instructions",
-    "title": "Individual assignment",
+    "objectID": "release/python_tutorial/python_tutorial.html#submission-instructions",
+    "href": "release/python_tutorial/python_tutorial.html#submission-instructions",
+    "title": "Python package tutorial",
     "section": "Submission Instructions",
-    "text": "Submission Instructions\nYou will submit a PDF to Gradescope for this individual assignment that includes:\n\nthe URL of the GitHub.com repository containing your toy/practice package in the Python programming language\nthe URL of the GitHub.com repository containing your toy/practice package in the R programming language",
+    "text": "Submission Instructions\nYou will submit a PDF to Gradescope for this individual assignment that includes:\n\nthe URL of the GitHub.com repository containing your toy/practice package in the Python programming language",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Individual assignment"
+      "Week 1",
+      "Python package tutorial"
     ]
   },
   {
@@ -178,7 +154,7 @@
     "text": "In this milestone, you will:\n\nWrite test cases and code iteratively\n\nIn the last milestone, you created your package structure and empty functions with documentation. In this milestone, you will focus on two things for your package: writing unit tests for your function specifications and writing the internal code for your functions. Recall that each team member should write at least one function and the unit tests for at least one function. By the end of this milestone, we should be able to install and use your package functions from GitHub (you do not need to publish your package on PyPI yet).\n\nContinue to manage issues professionally\n\nYou are also expected to continue to manage issues professionally using GitHub milestones and project boards. Before starting your work we encourage you to go through the bullet points below so that you can plan the milestone and assign tasks to individual team members. Note that your GitHub issues is one of the primary sources for us to see your work division and contribution.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 2",
       "Milestone 2"
     ]
   },
@@ -190,7 +166,7 @@
     "text": "In this milestone, you will:\n\nWrite test cases and code iteratively\n\nIn the last milestone, you created your package structure and empty functions with documentation. In this milestone, you will focus on two things for your package: writing unit tests for your function specifications and writing the internal code for your functions. Recall that each team member should write at least one function and the unit tests for at least one function. By the end of this milestone, we should be able to install and use your package functions from GitHub (you do not need to publish your package on PyPI yet).\n\nContinue to manage issues professionally\n\nYou are also expected to continue to manage issues professionally using GitHub milestones and project boards. Before starting your work we encourage you to go through the bullet points below so that you can plan the milestone and assign tasks to individual team members. Note that your GitHub issues is one of the primary sources for us to see your work division and contribution.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 2",
       "Milestone 2"
     ]
   },
@@ -202,7 +178,7 @@
     "text": "Resources to help you on your way:\n\nPython Packages book\nPytest docs\npasswordler Python package\n\n\n1. Write test cases and code iteratively\nBefore writing any code, revisit your function specifications from last week and revise them if needed. As you do this, think critically about what function inputs you expect from the user and what your function is supposed to do (e.g., return). The function should be written defensively. That is, it should handle incorrect input and errors detected during execution via throwing exceptions with useful error messages.\nWrite a unit tests for each specified function, which is named after the function being tested. The unit tests should test at least 3 to 5 edge of the most important cases to ensure that the function returns what is expected to the user. It should also test for expected errors. When writing your tests, build them around your function specifications and requirements.\nAfter writing your unit tests, write the internal code for your functions. Write function code and tests in close temporal proximity with each other. The process of writing function code and test cases will be iterative; there will be several rounds of writing tests \\(\\rightarrow\\) function improvement \\(\\rightarrow\\) writing more tests \\(\\rightarrow\\) function improvement \\(\\rightarrow\\) writing more tests \\(\\rightarrow\\) function improvement, etc. Make sure that the tests cover all code branches (e.g., if your function has an if statement, you should have tests where the if statement is true, and where the if statement is false.\nAs you develop your code and test cases, update your code documentation so that it makes sense with any of the changes you have made. Do not forget to also document your test functions. Check whether the code passes the unit tests you have written using the pytest package.\n\n\n2. Continue to manage issues professionally\nContinue managing issues effectively through project boards and milestones, make it clear who is responsible for what and what project milestone each task is associated with. In particular, create an issue for each function in the package. Each of these issues must be assigned to a single person on the team. We want all of you to get coding experience in the project and each team member should be responsible for a package function. So if you are a team of four, you’ll be writing four functions for your package and if you are a team of three, you will be writing three functions for your package.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 2",
       "Milestone 2"
     ]
   },
@@ -214,7 +190,7 @@
     "text": "Submission Instructions\nJust before you submit the milestone 2, create a release on your project repository on GitHub and name it exactly 1.0.0 (how to create a release). This release allows us and you to easily jump to the state of your repository at the time of submission for grading purposes, while you continue to work on your project for the next milestone.\nYou will submit a PDF to Gradescope for milestone 2 that includes:\n\nthe URL of your project’s GitHub.com repository\nthe URL of a GitHub release of your project’s project’s GitHub.com repository",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 2",
       "Milestone 2"
     ]
   },
@@ -226,7 +202,7 @@
     "text": "Expectations\n\nEveryone should contribute equally to all aspects of the project (e.g., code, writing, project management). This should be evidenced by a roughly equal number of commits, pull request reviews and participation in communication via GitHub issues.\nAfter the repository is set-up, each group member should work in a GitHub flow workflow; where they create branches for each feature or fix, which are reviewed and critiqued by at least one other teammate before the the pull request is accepted. Remember to add main branch protection to help insure this happens!\nYou should be committing to git and pushing to GitHub.com every time you work on this project.\nGit commit messages should be meaningful. These will be marked. It’s OK if one or two are less meaningful, but most should be.\nUse GitHub for project-related communication.\n\nUse GitHub issues to communicate with team mates (as opposed to email or Slack).\nCreate project boards using GitHub and link tasks to issues.\nCreate GitHub milestones to group related issues. In particular, make a milestone for this milestone called milestone1 and put all the relevant issues linked to it.\n\nUse proper grammar and full sentences throughout the project, especially in your README.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 2",
       "Milestone 2"
     ]
   },
@@ -238,7 +214,7 @@
     "text": "In this milestone, you will:\n\nSetup GitHub actions workflow for continuous integration\nSetup GitHub actions workflow for continuous deployment\nChoose a suitable license to your package and justify your choice\nAddress feedback to improve the package\nContinue to manage issues professionally",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 4",
       "Milestone 4"
     ]
   },
@@ -250,7 +226,7 @@
     "text": "In this milestone, you will:\n\nSetup GitHub actions workflow for continuous integration\nSetup GitHub actions workflow for continuous deployment\nChoose a suitable license to your package and justify your choice\nAddress feedback to improve the package\nContinue to manage issues professionally",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 4",
       "Milestone 4"
     ]
   },
@@ -259,10 +235,10 @@
     "href": "release/milestone4/milestone4.html#resources-to-help-you-on-your-way",
     "title": "Milestone 4",
     "section": "Resources to help you on your way:",
-    "text": "Resources to help you on your way:\n\nPython Packages book\nPytest docs\npasswordler Python package\n\n\n1. Setup GitHub actions workflow for continuous integration\nSetup GitHub Action workflows to check your packages:\n\nbuild\ntest suite\ncode style (optional)\n\nThese workflows should run on every push to any branch. We highly recommend using the ci-cd.yml file from the py-pkgs-cookiecutter repository.\n\n\n2. Setup GitHub actions workflow for continuous deployment\nSetup GitHub Action workflows so that the package is built and published to PyPI when pull requests are accepted to the main branch. The workflow should also use semantic versioning to automatically version the published releases. For Python we recommend using the ci-cd.yml file from the py-pkgs-cookiecutter repository.\n\n\n3. Choose a suitable license to your package and justify your choice\nExamine the license for your project and consider whether this is the choice you want to make, or whether you want to change the license. Discuss and reason the license choice in an issue in your package repository. All team members should make meaningful contributions to this discussion in the GitHub issue.\n\n\n4. Address feedback to improve the project and communicate improvements to reviewers\n\nAddress feedback:\nRevise your package to address feedback received from the DSCI 524 teaching team from past milestones, as well as feedback received from the peer review. 50% of your final grade for this milestone will be assessing whether you have addressed this feedback to improve your project.\nTo help us easily, and correctly, assess this, please use create the commit messages that address the feedback something like this:\nfix: Feedback addressed by ...\nOnce your continuous development is setup, this will update the CHANGELOG.md automatically, and the TA’s will be able to easily find the changes that addressed feedback.\nIf you already made changes before you know to write commit messages this way, you can open an issue and list the changes there. If you do this, please add a link to this issue in the PDF you submit to Gradescope.\nYou will be graded on a sliding scale for this, the more improvements you make, the higher your grade for this part of the milestone will be. The improvements should be at least one per team member, and they should significantly improve the project. This minimum could earn at most 37.5/50. To earn more, you need to exceed these minimum improvements.\n\n\nCommunicate improvements to reviewers\nIn the UBC-MDS/software-review-2025 repository, thank your reviewers for their feedback and let them know how their feedback led you to improve your package. Be specific when doing this, including both narrative and links to commits where code, test or documentation changes were made.\n\n\n\n5. Continue to manage issues professionally\nContinue managing issues effectively through project boards and milestones, make it clear who is responsible for what and what project milestone each task is associated with. In particular, create an issue for each function in the package. Each of these issues must be assigned to a single person on the team. We want all of you to get coding experience in the project and each team member should be responsible for a package function. So if you are a team of four, you’ll be writing four functions for your package and if you are a team of three, you will be writing three functions for your package.",
+    "text": "Resources to help you on your way:\n\nPython Packages book\nPytest docs\npasswordler Python package\n\n\n1. Setup GitHub actions workflow for continuous integration\nSetup GitHub Action workflows to check your packages:\n\nbuild\ntest suite\ncode style (optional)\n\nThese workflows should run on every push to any branch. We highly recommend using the ci-cd.yml file from the py-pkgs-cookiecutter repository.\n\n\n2. Setup GitHub actions workflow for continuous deployment\nSetup GitHub Action workflows so that the package is built and published to PyPI when pull requests are accepted to the main branch. The workflow should also use semantic versioning to automatically version the published releases. For Python we recommend using the ci-cd.yml file from the py-pkgs-cookiecutter repository.\n\n\n3. Choose a suitable license to your package and justify your choice\nExamine the license for your project and consider whether this is the choice you want to make, or whether you want to change the license. Discuss and reason the license choice in an issue in your package repository. All team members should make meaningful contributions to this discussion in the GitHub issue.\n\n\n4. Address feedback to improve the project and communicate improvements to reviewers\n\nAddress feedback:\nRevise your package to address feedback received from the DSCI 524 teaching team from past milestones, as well as feedback received from the peer review. 50% of your final grade for this milestone will be assessing whether you have addressed this feedback to improve your project.\nTo help us easily, and correctly, assess this, please use create the commit messages that address the feedback something like this:\nfix: Feedback addressed by ...\nOnce your continuous development is setup, this will update the CHANGELOG.md automatically, and the TA’s will be able to easily find the changes that addressed feedback.\nIf you already made changes before you know to write commit messages this way, you can open an issue and list the changes there. If you do this, please add a link to this issue in the PDF you submit to Gradescope.\nYou will be graded on a sliding scale for this, the more improvements you make, the higher your grade for this part of the milestone will be. The improvements should be at least one per team member, and they should significantly improve the project. This minimum could earn at most 37.5/50. To earn more, you need to exceed these minimum improvements.\n\n\nCommunicate improvements to reviewers\n\nIn the UBC-MDS-2026-27/software-review-2027 repository, thank your reviewers for their feedback and let them know how their feedback led you to improve your package. Be specific when doing this, including both narrative and links to commits where code, test or documentation changes were made.\n\n\n\n5. Continue to manage issues professionally\nContinue managing issues effectively through project boards and milestones, make it clear who is responsible for what and what project milestone each task is associated with. In particular, create an issue for each function in the package. Each of these issues must be assigned to a single person on the team. We want all of you to get coding experience in the project and each team member should be responsible for a package function. So if you are a team of four, you’ll be writing four functions for your package and if you are a team of three, you will be writing three functions for your package.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 4",
       "Milestone 4"
     ]
   },
@@ -274,7 +250,7 @@
     "text": "Submission Instructions\nJust before you submit the milestone 4, create a release on your project repository on GitHub and name it something that makes using your new knowledge from semantic versioning (how to create a release). This release allows us and you to easily jump to the state of your repository at the time of submission for grading purposes, while you continue to work on your project for the next milestone.\nYou will submit a PDF to Gradescope for milestone 4 that includes:\n\nthe URL of your project’s GitHub.com repository\nthe URL of a GitHub release of your project’s project’s GitHub.com repository\nthe URL of the GitHub issue where you discuss the license for your package",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 4",
       "Milestone 4"
     ]
   },
@@ -286,7 +262,7 @@
     "text": "Expectations\n\nEveryone should contribute equally to all aspects of the project (e.g., code, writing, project management). This should be evidenced by a roughly equal number of commits, pull request reviews and participation in communication via GitHub issues.\nAfter the repository is set-up, each group member should work in a GitHub flow workflow; where they create branches for each feature or fix, which are reviewed and critiqued by at least one other teammate before the the pull request is accepted.\nYou should be committing to git and pushing to GitHub.com every time you work on this project.\nGit commit messages should be meaningful. These will be marked. It’s OK if one or two are less meaningful, but most should be.\nUse GitHub for project-related communication.\n\nUse GitHub issues to communicate with team mates (as opposed to email or Slack).\nCreate project boards using GitHub and link tasks to issues.\nCreate GitHub milestones to group related issues. In particular, make a milestone for this milestone called milestone1 and put all the relevant issues linked to it.\n\nUse proper grammar and full sentences throughout the project, especially in your README.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 4",
       "Milestone 4"
     ]
   },
@@ -298,6 +274,42 @@
     "text": "Instructional Material\nCopyright (c) 2022 Tiffany A. Timbers, Varada Koltahar, Florencia D’Andrea\nAll instructional material in the DSCI_524_collab-sw-dev_students repository is made available under the Attribution 4.0 International (CC BY 4.0).\nThis is a human-readable summary of (and not a substitute for) the license.\nYou are free:\n\nto Share—copy and redistribute the material in any medium or format\nto Adapt—remix, transform, and build upon the material\n\nfor any purpose, even commercially.\nThe licensor cannot revoke these freedoms as long as you follow the license terms.\nUnder the following terms:\n\nAttribution—You must give appropriate credit (mentioning that your work is derived from work that is Copyright © Software Carpentry and, where practical, linking to http://software-carpentry.org/), provide a [link to the license][cc-by-human], and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\n\nNo additional restrictions—You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits. With the understanding that:\nNotices:\n\nYou do not have to comply with the license for elements of the material in the public domain or where your use is permitted by an applicable exception or limitation.\nNo warranties are given. The license may not give you all of the permissions necessary for your intended use. For example, other rights such as publicity, privacy, or moral rights may limit how you use the material.\n\n\n\nSoftware\nExcept where otherwise noted, the example programs and other software provided in the DSCI_524_collab-sw-dev_students repository are made available under the MIT license.\nMIT License\nCopyright (c) 2022 Tiffany A. Timbers, Varada Koltahar, Florencia D’Andrea\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
   },
   {
+    "objectID": "release/teamwork_contract/teamwork_contract.html",
+    "href": "release/teamwork_contract/teamwork_contract.html",
+    "title": "Teamwork contract",
+    "section": "",
+    "text": "Milestone 1 asks your team to draft a teamwork contract. Below is a Quarto template to start from. It is based on a contract a past MDS team wrote for their DSCI 524 group project.\nYou also wrote a contract in DSCI 522: bring what you learned from it. Reflect on what went well and what didn’t in your last group project, and build new ways of working into this contract to improve your group project experience this block.",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Teamwork contract"
+    ]
+  },
+  {
+    "objectID": "release/teamwork_contract/teamwork_contract.html#how-to-use-the-template",
+    "href": "release/teamwork_contract/teamwork_contract.html#how-to-use-the-template",
+    "title": "Teamwork contract",
+    "section": "How to use the template",
+    "text": "How to use the template\n\nCreate a file named team-contract.qmd. The contract is fairly personal, so do not push it to your public package repository.\nCopy the template below (the button at the top right of the block copies it) and paste it into team-contract.qmd.\nReplace everything in [square brackets]. The template is a starting point, not a form: change, add or remove anything so it describes how your team will work. Talk it through as a team before you write it down. A contract that is mostly the template with the brackets filled in will lose marks.\nEvery team member reads the syllabus, including the lab attendance policy, then writes their name and the date in the Acknowledgement section at the end. Keep this section in your contract.\nRender it to PDF from the terminal:\nquarto render team-contract.qmd\nThis creates team-contract.pdf next to it. The template uses Quarto’s built-in Typst format, so you do not need LaTeX installed.\nUpload team-contract.pdf to Gradescope with your Milestone 1 submission.",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Teamwork contract"
+    ]
+  },
+  {
+    "objectID": "release/teamwork_contract/teamwork_contract.html#template",
+    "href": "release/teamwork_contract/teamwork_contract.html#template",
+    "title": "Teamwork contract",
+    "section": "Template",
+    "text": "Template\n---\ntitle: \"Team contract\"\nsubtitle: \"DSCI 524, group [NUMBER]\"\nauthor:\n  - \"[TEAM MEMBER 1]\"\n  - \"[TEAM MEMBER 2]\"\n  - \"[TEAM MEMBER 3]\"\n  - \"[TEAM MEMBER 4]\" # delete this line for a team of three\ndate: today\nformat: typst\n---\n\n## Expectations\n\nThe time expected for group members to work on DSCI 524\nwill be a maximum of [NUMBER] hours a week,\nunless all the team members agree to lengthen the time expected.\nIf team members cannot complete their sections within the maximum hours,\nmembers should give notice on Slack at least 24 hours before the group submission deadline\nto see if work should be redistributed or if the expected time should be increased.\n\nAll submissions are expected to meet the criteria of the milestones\nas set out in the instructions.\nThis includes making sure all functions work,\ncreating tests for all our functions,\ndocumenting them,\nand using proper grammar in written submissions.\n\n## Work distribution\n\nAt each weekly meeting, we will split the milestone into small tasks,\nopen a GitHub issue for each one, and assign it to a team member.\nOver the course, everyone should do a similar amount of\ncoding, testing, documentation, and reviewing.\n[DESCRIBE HOW YOUR TEAM WILL MAKE SURE THE WORK STAYS FAIR,\nE.G., EACH MEMBER OWNS A FUNCTION AND ITS TESTS,\nAND WE ROTATE WHO WORKS ON DOCUMENTATION AND CONTINUOUS INTEGRATION.]\n\n## Availability\n\nTeam members are not available at the following times:\n\n- [TEAM MEMBER 1]: [E.G., EVENINGS AFTER 8 PM, SUNDAYS]\n- [TEAM MEMBER 2]: [...]\n- [TEAM MEMBER 3]: [...]\n- [TEAM MEMBER 4]: [...]\n\nWe will not expect replies or reviews from someone during their unavailable times.\n\n## Meetings\n\nMeeting times were established during the initial team meeting held on [DATE].\nMeetings will be held [PLACE, OR ONLINE ON ...] at the following times:\n\n- [DAY]: [TIME]\n- [DAY]: [TIME] (if needed)\n\nThe group will have a second formal meeting during the DSCI 524 lab on [DAY] at [TIME].\nAll members are expected to attend the meetings.\nIf a member cannot make a meeting,\nwritten notice must be given 24 hours before the meeting to discuss alternative options.\n\n## Communication\n\nAll project discussion outside of meetings will happen in GitHub issues:\nideas, suggestions, decisions, splitting up tasks, and meeting notes.\nWork is submitted and reviewed through pull requests.\nSlack is only for scheduling meetings and quick informal messages.\nIf an important decision is made on Slack, we will record it in a GitHub issue.\n\n## Reviews\n\nAll members are expected to submit a pull request for their work\non the package's repository on GitHub.com.\nMembers are expected to add teammates as reviewers,\nso that every pull request is reviewed by another teammate.\nPull requests should be reviewed within [NUMBER] hours after creation.\n\n## Use of AI\n\n[DESCRIBE IF AND HOW YOUR TEAM WILL USE GENERATIVE AI (E.G., CHATGPT, CLAUDE, COPILOT),\nAND FOR WHAT KINDS OF TASKS.]\nEvery team member is responsible for understanding and checking\nany code or text they submit, whether or not AI helped write it.\nPull requests and GitHub issues are opened by team members, never by an AI agent or chat bot.\nWe may use AI agents to help double-check the code before merging pull requests,\nbut ultimately it is human reviewers who make the final decisions and merge the pull requests.\n\n## Roles\n\nThere are two roles team members will be responsible for each week:\n\n1. Scribe:\n    - Responsible for taking notes at the meetings and in-class lab sessions,\n      and adding them as a GitHub issue.\n    - Responsible for sharing all notes and in-class activities with teammates.\n2. Proof-reader:\n    - Responsible for doing a final check of the submission before the deadline,\n      to make sure all requirements are satisfied.\n\nRoles will be rotated each week, so that each team member does each role at least once.\n\n## Deadlines\n\nDeadlines for individual items will be assigned during meetings.\nThe proof-reader will review the work on [DAY]\nand ensure that the final version is ready for submission,\nand will create the required GitHub release.\n\n## Breach of contract\n\nFailure to follow the team contract will result in a three-step warning system:\n\n1. A written Slack notice that outlines the violation of the team contract\n   and reminds the member of the team contract's conditions.\n2. A meeting to discuss the behaviour,\n   after which the member writes an agreement to follow the team contract.\n3. Reaching out to the lab instructor or TAs about the issues with the teammate.\n\n## Acknowledgement\n\nBy writing our names below, each of us confirms that we have read\nthe [DSCI 524 syllabus](https://ubc-mds.github.io/DSCI_524_collab-sw-dev/),\nincluding its [lab attendance policy](https://ubc-mds.github.io/DSCI_524_collab-sw-dev/#policies):\nwe are expected to attend 100% of our scheduled lab hours,\nand missing more than 20% of them without an academic concession\nmeans a maximum course grade of 67%.\n\n| Team member     | Date   |\n|-----------------|--------|\n| [TEAM MEMBER 1] | [DATE] |\n| [TEAM MEMBER 2] | [DATE] |\n| [TEAM MEMBER 3] | [DATE] |\n| [TEAM MEMBER 4] | [DATE] |",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Teamwork contract"
+    ]
+  },
+  {
     "objectID": "release/milestone3/milestone3.html",
     "href": "release/milestone3/milestone3.html",
     "title": "Milestone 3",
@@ -305,7 +317,7 @@
     "text": "In this milestone, you will:\n\nWrite and publish the package-level documentation\nContinue to manage issues professionally",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 3",
       "Milestone 3"
     ]
   },
@@ -317,7 +329,7 @@
     "text": "In this milestone, you will:\n\nWrite and publish the package-level documentation\nContinue to manage issues professionally",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 3",
       "Milestone 3"
     ]
   },
@@ -329,7 +341,7 @@
     "text": "Resources to help you on your way:\n\nPython Packages book\nPytest docs\npasswordler Python package\n\n\n1. Write and publish the package-level documentation\nYour package-level documentation should be very clear and polished by the end of this milestone. It should include a vignette (i.e., an article/tutorial) demonstrating how to use all your package functions on a more real-life example than the examples in the function documentation. There should be clear and well written narrative to go along with the code examples in the vignette. Essentially, this documentations should enable any user with minimal expertise to be able to run your package functions and play around with them.\nThis documentation should be published to a website, using the tools most appropriate for the programming language you wrote your code in. For Python, all function documentation should be rendered using the napolean Sphinx extension and readable on ReadTheDocs. Your vignette should be a Jupyter notebook in the docs folder.\nHere are some examples of good vignettes/tutorials:\n\nhttps://altair-viz.github.io/case_studies/exploring-weather.html\nhttps://matplotlib.org/stable/tutorials/images.html\nhttps://pandas.pydata.org/docs/user_guide/groupby.html\n\nMake sure you tell your users about the status of your docs and where they can view a rendered version! The easiest way to do this is to add the ReadtheDocs status button to your packages README.md file. You can find this under your project on ReadtheDocs by clicking the “i” icon beside the badge (see image below):\n\n\nQuality expectations\nGiven this is the main focus of your package this week, we want to make it clear that we have very high expectations for the quality of your package documentation.\nThis means that we expect:\n\nAn extremely clear narrative demonstrating the use of all your package functions.\nThe demonstration should be on a rich/real-life example that is motivating yet understandable.\nThe grammar and spelling should be flawless.\n\n\n\n\n2. Continue to manage issues professionally\nContinue managing issues effectively through project boards and milestones, make it clear who is responsible for what and what project milestone each task is associated with. In particular, create an issue for each function in the package. Each of these issues must be assigned to a single person on the team. We want all of you to get coding experience in the project and each team member should be responsible for a package function. So if you are a team of four, you’ll be writing four functions for your package and if you are a team of three, you will be writing three functions for your package.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 3",
       "Milestone 3"
     ]
   },
@@ -341,7 +353,7 @@
     "text": "Submission Instructions\nJust before you submit the milestone 3, create a release on your project repository on GitHub and name it exactly 1.1.0 (how to create a release). This release allows us and you to easily jump to the state of your repository at the time of submission for grading purposes, while you continue to work on your project for the next milestone.\nYou will submit a PDF to Gradescope for milestone 3 that includes:\n\nthe URL of your project’s GitHub.com repository\nthe URL of a GitHub release of your project’s project’s GitHub.com repository",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 3",
       "Milestone 3"
     ]
   },
@@ -353,44 +365,80 @@
     "text": "Expectations\n\nEveryone should contribute equally to all aspects of the project (e.g., code, writing, project management). This should be evidenced by a roughly equal number of commits, pull request reviews and participation in communication via GitHub issues.\nAfter the repository is set-up, each group member should work in a GitHub flow workflow; where they create branches for each feature or fix, which are reviewed and critiqued by at least one other teammate before the the pull request is accepted.\nYou should be committing to git and pushing to GitHub.com every time you work on this project.\nGit commit messages should be meaningful. These will be marked. It’s OK if one or two are less meaningful, but most should be.\nUse GitHub for project-related communication.\n\nUse GitHub issues to communicate with team mates (as opposed to email or Slack).\nCreate project boards using GitHub and link tasks to issues.\nCreate GitHub milestones to group related issues. In particular, make a milestone for this milestone called milestone1 and put all the relevant issues linked to it.\n\nUse proper grammar and full sentences throughout the project, especially in your README.",
     "crumbs": [
       "Textbook",
-      "Assessments",
+      "Week 3",
       "Milestone 3"
     ]
   },
   {
     "objectID": "release/peer_review/peer_review.html",
     "href": "release/peer_review/peer_review.html",
-    "title": "Peer review: Constructively reviewing packages",
+    "title": "Peer review",
     "section": "",
-    "text": "In this assignment, you will get to practice peer review of a software package by reviewing a software package created by your classmates. You will be writing your review in an issue in this repository for the package you were assigned to review. You will be evaluated on the thoughtfullness and usefullness of your feedback in the review.\n\n\n\nAt the beginning of the week, each team must initiate a review request by opening an issue per software package in the UBC-MDS/software-review-2025 repository.\nWhen opening the issue, fill in the issue template with the required information.\nYou can find the names of who was assigned to review your project here.\n\n\n\n\n\nRead the Intro, Our Goals, Benefits for Package Authors, Package Scope (What we review) and Why Open Review Matters sections of the About the pyOpenSci software peer review process chapter.\nRead the PyOpenSci Guide for Reviewers.\n\n\n\n\n\nOnce an issue is assigned to you, you can start your review. If nothing is assigned to you by the end of the lab, please contact the team whose package you are assigned to review.\nUsing the package-specific template below, review the package assigned to you and write your comprehensive review.\n\nPython\n\n\nOther than checking the boxes in the template, we ask you to give at least 5-point constructive feedback in the Review Comments section. It is OK to have some overlap with the other person reviewing the package, but there should be at least 2 points of constructive feedback unique to each review.\nWe encourage discussion and conversation between the authors and reviewers in the issue.\nEach team will get a chance to address your comments in milestone 4!\n\n\n\n\nHere are some example reviews for your reference. Look for Package Review in the conversation.\n\nR package reviews\n\nopentripplanner\nmapscanner\n\nPython package reviews\n\nMovingPandas\nerddapy\n\n\nSome more guidance when you write your reviews.\n\nBe concrete and specific: support your claims with evidence: provide an example or point to specific things when you write comments.\nBe empathetic: when you write feedback, try to put yourself at the receiving end and think about what feedback would have been useful for you.\nBe Constructive: Do not use evaluative or judgmental language; instead be constructive and help them build on their strengths.\nTone: Don’t be mean. A good test to determine whether you are being mean or not is putting yourself or a close friend at the receiving end or imagining whether you can say it to them in a face-to-face conversation.\n\n\n\n\nYou will submit a PDF to Gradescope for this peer review that includes:\n\nyour GitHub.com username\nthe URL of to the issue containing your peer review (ideally linked to your post)",
+    "text": "You review another team’s Python package and write your review in a GitHub issue. You are graded on how specific and useful your feedback is.\n\n\n\n\n\n\nImportant\n\n\n\nDeadline: TBD (see Deliverables in the syllabus). This is earlier than the Milestone 4 deadline, so each team has time to act on the feedback it receives.\n\n\n\nAs a team: open a review request for your own package\nOn your own: do the readings, then review the package you are assigned, using the pyOpenSci review template\nWrite at least 5 pieces of constructive feedback, with at least 2 unique ones (i.e., feedback that no other reviewer gave)\nSubmit your GitHub username and the link to your review on Gradescope\n\nAfterwards, your team addresses some of the feedback it received: that part is in Milestone 4.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Peer review: Constructively reviewing packages"
+      "Week 4",
+      "Peer review"
     ]
   },
   {
-    "objectID": "release/peer_review/peer_review.html#resources-and-guidelines-to-help-you-on-your-way",
-    "href": "release/peer_review/peer_review.html#resources-and-guidelines-to-help-you-on-your-way",
-    "title": "Peer review: Constructively reviewing packages",
+    "objectID": "release/peer_review/peer_review.html#summary",
+    "href": "release/peer_review/peer_review.html#summary",
+    "title": "Peer review",
     "section": "",
-    "text": "Here are some example reviews for your reference. Look for Package Review in the conversation.\n\nR package reviews\n\nopentripplanner\nmapscanner\n\nPython package reviews\n\nMovingPandas\nerddapy\n\n\nSome more guidance when you write your reviews.\n\nBe concrete and specific: support your claims with evidence: provide an example or point to specific things when you write comments.\nBe empathetic: when you write feedback, try to put yourself at the receiving end and think about what feedback would have been useful for you.\nBe Constructive: Do not use evaluative or judgmental language; instead be constructive and help them build on their strengths.\nTone: Don’t be mean. A good test to determine whether you are being mean or not is putting yourself or a close friend at the receiving end or imagining whether you can say it to them in a face-to-face conversation.",
+    "text": "You review another team’s Python package and write your review in a GitHub issue. You are graded on how specific and useful your feedback is.\n\n\n\n\n\n\nImportant\n\n\n\nDeadline: TBD (see Deliverables in the syllabus). This is earlier than the Milestone 4 deadline, so each team has time to act on the feedback it receives.\n\n\n\nAs a team: open a review request for your own package\nOn your own: do the readings, then review the package you are assigned, using the pyOpenSci review template\nWrite at least 5 pieces of constructive feedback, with at least 2 unique ones (i.e., feedback that no other reviewer gave)\nSubmit your GitHub username and the link to your review on Gradescope\n\nAfterwards, your team addresses some of the feedback it received: that part is in Milestone 4.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Peer review: Constructively reviewing packages"
+      "Week 4",
+      "Peer review"
+    ]
+  },
+  {
+    "objectID": "release/peer_review/peer_review.html#open-a-review-request-as-a-team",
+    "href": "release/peer_review/peer_review.html#open-a-review-request-as-a-team",
+    "title": "Peer review",
+    "section": "1. Open a review request (as a team)",
+    "text": "1. Open a review request (as a team)\nOnly one person on your team does this, at the beginning of the week:\n\nGo to software-review-2027 and open a new issue for your package.\nFill in the issue template with the required information.\n\nThe reviewer assignments show who reviews your package.",
+    "crumbs": [
+      "Textbook",
+      "Week 4",
+      "Peer review"
+    ]
+  },
+  {
+    "objectID": "release/peer_review/peer_review.html#readings-on-your-own",
+    "href": "release/peer_review/peer_review.html#readings-on-your-own",
+    "title": "Peer review",
+    "section": "2. Readings (on your own)",
+    "text": "2. Readings (on your own)\n\nRead the Intro, Our Goals, Benefits for Package Authors, Package Scope (What we review) and Why Open Review Matters sections of the About the pyOpenSci software peer review process chapter.\nRead the pyOpenSci Guide for Reviewers.",
+    "crumbs": [
+      "Textbook",
+      "Week 4",
+      "Peer review"
+    ]
+  },
+  {
+    "objectID": "release/peer_review/peer_review.html#review-a-package-on-your-own",
+    "href": "release/peer_review/peer_review.html#review-a-package-on-your-own",
+    "title": "Peer review",
+    "section": "3. Review a package (on your own)",
+    "text": "3. Review a package (on your own)\n\nFind the package you review in the reviewer assignments, then find that team’s issue in software-review-2027. If the team hasn’t opened an issue by the end of the lab, contact them.\nRead the package’s README and documentation, install it and try it out, and read the code and tests in its repository.\nWrite your review as a comment in their issue: copy the pyOpenSci peer review template into your comment, check the boxes, then write at least 5 pieces of constructive feedback under Review Comments. Some overlap with the other reviewer is fine, but at least 2 feedback must be unique ones (i.e., no other reviewer made the same comment).\nIf the team replies, answer them: discussion in the issue is welcome.\n\n\n\n\n\n\n\nTipHow to write a good review\n\n\n\n\n\n\nBe concrete: point to the exact function, file, line, test or sentence in the documentation, and suggest a fix.\nBe empathetic: write the feedback you would find useful on your own package.\nBe constructive: build on what works; avoid judgmental words.\nBe kind: only write what you would say face to face to a friend.\nUse your own words.\n\n\n\n\n\n\n\n\n\n\nTipExample package reviews\n\n\n\n\n\nLook for Package Review in the conversation.\n\nPython package reviews\n\nMovingPandas\nerddapy\n\nR package reviews\n\nopentripplanner\nmapscanner",
+    "crumbs": [
+      "Textbook",
+      "Week 4",
+      "Peer review"
     ]
   },
   {
     "objectID": "release/peer_review/peer_review.html#submission-instructions",
     "href": "release/peer_review/peer_review.html#submission-instructions",
-    "title": "Peer review: Constructively reviewing packages",
-    "section": "",
-    "text": "You will submit a PDF to Gradescope for this peer review that includes:\n\nyour GitHub.com username\nthe URL of to the issue containing your peer review (ideally linked to your post)",
+    "title": "Peer review",
+    "section": "Submission instructions",
+    "text": "Submission instructions\nOn Gradescope, enter (there is no PDF to upload):\n\nyour GitHub.com username\nthe URL of the issue that contains your review (ideally a link to your comment)\n\n\n\n\n\n\n\nTipRubric\n\n\n\n\n\nYou start at 100% and lose marks for each problem below.\n\n\n\n\n\n\n\nGrade\nProblem\n\n\n\n\n-20%\nDid not submit GitHub username\n\n\n-80%\nThe submission has no link to the GitHub issue\n\n\n-10%\nThe review doesn’t use the pyOpenSci review template\n\n\n-10%\nAt least one comment is vague: it is hard to tell what is wrong or how to improve it\n\n\n-20%\nThere are fewer than 5 review comments\n\n\n-20%\nFewer than 2 comments are your own (the others repeat another reviewer)\n\n\n-20%\nAt least two of your comments are very similar to each other",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Peer review: Constructively reviewing packages"
+      "Week 4",
+      "Peer review"
     ]
   },
   {
@@ -398,23 +446,131 @@
     "href": "release/team_work/team_work.html",
     "title": "Team project reflection",
     "section": "",
-    "text": "The purpose of this individual report is to give you an avenue to present your viewpoint as to how the project went, how the group worked together, and your role in the group. Each group member must complete this form to report on the contributions of yourself and the other group members. That information can, if needed, be used to adjust final grades of individuals. This is a private report, meaning that none of your classmates will see this report.\nEvaluate each member of your group by writing the number that best reflects the extent to which they participated, prepared, helped the group excel, and was a team player. Use the following ratings:\nPreparation. Prepared for group meetings and presentations; has spent time becoming familiar with the material relevant for the project; understands the project’s goal and expectations; does what they say they will do on time;\nattends and is on time to group meetings and presentations.\nParticipation & communication.\nArticulates ideas effectively when speaking or writing; work is without grammatical errors; listens to others; encourages others to talk.\nHelps group excel.\nExpresses great interest in group success by evaluating ideas and suggestions; initiates problem solving; influences and encourages others to set up high standards; doesn’t accept just any idea but looks for the best ideas; stays motivated from beginning to end of project.\nTeam player (cooperation). Knows when to be a leader and a follower; keeps an open mind; compromises when appropriate; can take criticism; respects others.\nBelow, briefly describe the specific contribution(s) each team member (including yourself) made to your project. Point form is fine. Specifically, comment on the following areas:",
+    "text": "This is a short, private report on how your team project went: your teammates never see it. You rate yourself and each teammate, and describe what everyone contributed. We read it alongside your GitHub history to set the team work multiplier (see Deliverables in the syllabus).\n\n\n\n\n\n\nImportantDeadline: TBD\n\n\n\nPlease do this after you submit the final version of Milestone 4. Take a deep breath, have some hot chocolate and get a good night’s sleep. Then reflect with a fresh mind, and submit it by the deadline.\n\n\n\nCopy the template into a file named teamwork-reflection.qmd\nRate every team member, including yourself, from 1 to 4 in four areas\nDescribe each person’s contributions and how the team worked\nRender it to PDF and submit it on Gradescope\n\n\n\n\n\n\n\nImportantKeep it private\n\n\n\nSave the file outside your package repository and never push it to GitHub: your teammates can see everything there. Write it in your own words, and keep your teammates’ information out of AI tools.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Team project reflection"
+      "Week 4",
+      "Teamwork reflection"
     ]
   },
   {
-    "objectID": "release/team_work/team_work.html#submission",
-    "href": "release/team_work/team_work.html#submission",
+    "objectID": "release/team_work/team_work.html#summary",
+    "href": "release/team_work/team_work.html#summary",
     "title": "Team project reflection",
-    "section": "Submission",
-    "text": "Submission\nWhen you have filled this out, please render the document as a PDF and submit it to Gradescope.",
+    "section": "",
+    "text": "This is a short, private report on how your team project went: your teammates never see it. You rate yourself and each teammate, and describe what everyone contributed. We read it alongside your GitHub history to set the team work multiplier (see Deliverables in the syllabus).\n\n\n\n\n\n\nImportantDeadline: TBD\n\n\n\nPlease do this after you submit the final version of Milestone 4. Take a deep breath, have some hot chocolate and get a good night’s sleep. Then reflect with a fresh mind, and submit it by the deadline.\n\n\n\nCopy the template into a file named teamwork-reflection.qmd\nRate every team member, including yourself, from 1 to 4 in four areas\nDescribe each person’s contributions and how the team worked\nRender it to PDF and submit it on Gradescope\n\n\n\n\n\n\n\nImportantKeep it private\n\n\n\nSave the file outside your package repository and never push it to GitHub: your teammates can see everything there. Write it in your own words, and keep your teammates’ information out of AI tools.",
     "crumbs": [
       "Textbook",
-      "Assessments",
-      "Team project reflection"
+      "Week 4",
+      "Teamwork reflection"
+    ]
+  },
+  {
+    "objectID": "release/team_work/team_work.html#how-to-use-the-template",
+    "href": "release/team_work/team_work.html#how-to-use-the-template",
+    "title": "Team project reflection",
+    "section": "How to use the template",
+    "text": "How to use the template\n\nCreate a file named teamwork-reflection.qmd in a folder outside your package repository.\nCopy the template below and paste it into teamwork-reflection.qmd.\nReplace everything in [square brackets]. Point form is fine for the questions: a few honest, specific points are better than long paragraphs.\nRender it to PDF from the terminal:\nquarto render teamwork-reflection.qmd\nThis creates teamwork-reflection.pdf next to it. The template uses Quarto’s built-in Typst format, so you do not need LaTeX installed.",
+    "crumbs": [
+      "Textbook",
+      "Week 4",
+      "Teamwork reflection"
+    ]
+  },
+  {
+    "objectID": "release/team_work/team_work.html#template",
+    "href": "release/team_work/team_work.html#template",
+    "title": "Team project reflection",
+    "section": "Template",
+    "text": "Template\n---\ntitle: \"Team project reflection\"\nsubtitle: \"DSCI 524, group [NUMBER]\"\nauthor: \"[YOUR NAME]\"\ndate: today\nformat: typst\n---\n\n## 1. Ratings\n\nRate every team member, including yourself, from 1 to 4 in each area:\n\n- **4**: usually (over 90% of the time)\n- **3**: frequently (more often than not)\n- **2**: sometimes (less than half the time)\n- **1**: rarely (never or once in a great while)\n\nThe four areas:\n\n- **Preparation:** prepares for meetings; knows the material and the project's goals;\n  does what they say they will do, on time; comes to meetings on time.\n- **Participation and communication:** explains ideas clearly in speech and writing;\n  listens to others; encourages others to talk.\n- **Helps the group excel:** cares about the team's success; weighs ideas and looks for the best one;\n  starts solving problems; keeps the standard high; stays motivated to the end.\n- **Team player (cooperation):** knows when to lead and when to follow; keeps an open mind;\n  compromises when it makes sense; takes criticism; respects others.\n\n| Name                   | Preparation | Participation & communication | Helps group excel | Team player |\n|------------------------|-------------|-------------------------------|-------------------|-------------|\n| [YOUR NAME] (me)       | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |\n| [TEAM MEMBER 2]        | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |\n| [TEAM MEMBER 3]        | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |\n| [TEAM MEMBER 4]        | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |\n\n&lt;!-- Delete the TEAM MEMBER 4 row for a team of three. --&gt;\n\n## 2. Contributions\n\n**My role and what I did for the project:**\n\n- [...]\n\n**Role and contributions of [TEAM MEMBER 2]:**\n\n- [...]\n\n**Role and contributions of [TEAM MEMBER 3]:**\n\n- [...]\n\n**Role and contributions of [TEAM MEMBER 4]:** &lt;!-- delete for a team of three --&gt;\n\n- [...]\n\n## 3. How the team worked together\n\n**What went well:**\n\n- [...]\n\n**What went poorly, and what we could have done differently:**\n\n- [...]",
+    "crumbs": [
+      "Textbook",
+      "Week 4",
+      "Teamwork reflection"
+    ]
+  },
+  {
+    "objectID": "release/team_work/team_work.html#submission-instructions",
+    "href": "release/team_work/team_work.html#submission-instructions",
+    "title": "Team project reflection",
+    "section": "Submission instructions",
+    "text": "Submission instructions\nUpload teamwork-reflection.pdf to Gradescope.",
+    "crumbs": [
+      "Textbook",
+      "Week 4",
+      "Teamwork reflection"
+    ]
+  },
+  {
+    "objectID": "release/milestone1/milestone1.html",
+    "href": "release/milestone1/milestone1.html",
+    "title": "Milestone 1",
+    "section": "",
+    "text": "During this course you will work collaboratively in assigned teams of four to develop a Python software package. Your package could contain functions that: - are entirely new to the R or Python ecosystem or - improve upon pre-existing functions in either language or - re-implement existing code/functions that you wish to deepen your understanding of (e.g., in a past year one student decided to write a linear regression package from scratch).\nAt the end of this project, these packages should: - contain at least 4 useful functions (depending upon your team size, there should be at minimum one function per team member) that handle errors gracefully - be well documented - have unit and integration tests - use GitHub actions for continuous integration (with a passing build stamp in the README) - have a Software Licence that describes how you will permit others to use your work - have a code of conduct document that describes behavioural expectations of team interactions - have a contributions document that outlines how the team will work together (expected workflow practices) - have a Git history that demonstrates the proposed workflow in the CONTRIBUTING.md file was followed and that all group members contributed equally - demonstrate the GitHub issues were used effectively for project communication, organization and management (e.g., GitHub milestones and project boards should be used)",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Milestone 1"
+    ]
+  },
+  {
+    "objectID": "release/milestone1/milestone1.html#overall-project-summary",
+    "href": "release/milestone1/milestone1.html#overall-project-summary",
+    "title": "Milestone 1",
+    "section": "",
+    "text": "During this course you will work collaboratively in assigned teams of four to develop a Python software package. Your package could contain functions that: - are entirely new to the R or Python ecosystem or - improve upon pre-existing functions in either language or - re-implement existing code/functions that you wish to deepen your understanding of (e.g., in a past year one student decided to write a linear regression package from scratch).\nAt the end of this project, these packages should: - contain at least 4 useful functions (depending upon your team size, there should be at minimum one function per team member) that handle errors gracefully - be well documented - have unit and integration tests - use GitHub actions for continuous integration (with a passing build stamp in the README) - have a Software Licence that describes how you will permit others to use your work - have a code of conduct document that describes behavioural expectations of team interactions - have a contributions document that outlines how the team will work together (expected workflow practices) - have a Git history that demonstrates the proposed workflow in the CONTRIBUTING.md file was followed and that all group members contributed equally - demonstrate the GitHub issues were used effectively for project communication, organization and management (e.g., GitHub milestones and project boards should be used)",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Milestone 1"
+    ]
+  },
+  {
+    "objectID": "release/milestone1/milestone1.html#milestone-1-summary",
+    "href": "release/milestone1/milestone1.html#milestone-1-summary",
+    "title": "Milestone 1",
+    "section": "Milestone 1 summary",
+    "text": "Milestone 1 summary\nIn this milestone, you will:\n\nDraft a team work contract\nChoose a topic for your software package\nCreate project structure for the software package\nWrite function specifications and documentation\nManage issues professionally",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Milestone 1"
+    ]
+  },
+  {
+    "objectID": "release/milestone1/milestone1.html#resources-to-help-you-on-your-way",
+    "href": "release/milestone1/milestone1.html#resources-to-help-you-on-your-way",
+    "title": "Milestone 1",
+    "section": "Resources to help you on your way:",
+    "text": "Resources to help you on your way:\n\nPython Packages book\nPytest docs\npasswordler Python package\n\n\n1. Draft a team work contract\nSimilar to what you did in DSCI 522, create a teamwork contract. The contract should outline how you are committed to work together so that you are accountable to one another. Start from the teamwork contract template, or from your team contract document from 522, and adapt it for your new team. Every team member also acknowledges the syllabus and its lab attendance policy in the contract. It is a fairly personal document and please do not push it into your public repositories.\n\nIn writing this, we recommend reflecting on what went well and what didn’t go well in your last group project, and incorporating new ways of working in this team work contract to improve your group project experience this block.\n\n\n\n2. Choose a topic for your software package\nAs a team, collaboratively come up with a topic for your software package.\n\n\n3. Create project structure for the software package\n\nCreate the project structure for your software package, and push it as a public repository in the UBC-MDS organization on Github.com. There is a quickstart guide for setting up the structure for Python project, you can find it here. This time when you are prompted as whether to include GitHub Actions, say yes! In particular, choose option 3 (build + deploy).\nThe name of the repository should be relevant to the package/project topics.\nDuring project creation, you will be prompted to pick a license and for now choose the MIT license. You may change it later when you learn more about licenses.\nOnce the projects have been created, add a section to the README.md file called ## Contributors and listing the contributors’ names there (i.e., the names of the members of your student team).\nEdit CONDUCT.md to include the code of conduct for contributing to your project. The intention behind creating this file is fostering a healthy and positive work dynamic. Recall that you already have done something similar in DSCI 522, and you can start with that document and adapt it for your new team. Note that when you create the project structure with the methods above, a default version of this file will be created. You may choose to use it or adapt it with appropriate attributions.\nAgree upon a collaboration strategy that describes how you will work together on this project (e.g., GitHub flow and edit CONTRIBUTING.md to reflect your strategy. Again, there will be a default version of this file. You can use it as is or adapt it with appropriate attribution. Here are some example CONTRIBUTING.md files for your reference.\n\nSoftware Carpentry CONTRIBUTING.md\nfactory_bot_rails CONTRIBUTING.md\nmoby CONTRIBUTING.md\n\nOutline the package you would like to build in the README.md file. In particular, your README.md should contain:\n\na summary paragraph that describes the project at a high level\na bulleted list of the functions (and datasets if applicable) that will be included in the package (this should be a 1-2 sentence description for each function/dataset)\na paragraph describing where your packages fit into the Python ecosystem (are there any other Python packages that have the same/similar functionality? Provide links to any that do. If none exist, then clearly state this as well).\n\n\n\n\n4. Write function specifications and documentation\nFor this milestone you will write function documentation that will serve as specifications (e.g., a function definition with function and argument names), but you will NOT write any code for your package functions. Specifically, set-up empty functions (with appropriate function names) containing no code in the files where you will eventually write code. Write function documentation (e.g., complete docstrings). These are the functions you wrote about in your README.md file.\n\nNote: for your Python packages, because you have not written code or tests yet there will be many checks from the .github/workflows/*.yml file(s) that do not pass at this stage. This is fine and you can ignore them for now. We will work to have these checks pass in later milestones.\n\n\n\n5. Manage issues professionally\nManage issues effectively through project boards and milestones, make it clear who is responsible for what and what project milestone each task is associated with. In particular, create an issue for each function in the package. Each of these issues must be assigned to a single person on the team. We want all of you to get coding experience in the project and each team member should be responsible for a package function. So if you are a team of four, you’ll be writing four functions for your package and if you are a team of three, you will be writing three functions for your package.\nTo ensure the TA’s can grade your project board, change the visibility from the default private setting to the public setting. To change the visibility of the project board do the following:\n\nGo to the project board and click on the three vertical dots on the right-hand side of the board and select settings\nScroll to the bottom of the Settings page to the “Danger zone” and under visibility select “Public”.",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Milestone 1"
+    ]
+  },
+  {
+    "objectID": "release/milestone1/milestone1.html#submission-instructions",
+    "href": "release/milestone1/milestone1.html#submission-instructions",
+    "title": "Milestone 1",
+    "section": "Submission Instructions",
+    "text": "Submission Instructions\nYou will submit a PDF to Gradescope for milestone 1 that includes:\n\nthe URL of your software package’s GitHub.com repository\nthe URL of a GitHub release of your software package’s GitHub.com repository\na copy of your teamwork contract (team-contract.pdf)\n\n\nCreating a release on GitHub.com\nJust before you submit the milestone 1, create a release on your project repository on GitHub and name it exactly 0.0.1 (how to create a release). This release allows us and you to easily jump to the state of your repository at the time of submission for grading puroposes, while you continue to work on your project for the next milestone.",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Milestone 1"
+    ]
+  },
+  {
+    "objectID": "release/milestone1/milestone1.html#expectations",
+    "href": "release/milestone1/milestone1.html#expectations",
+    "title": "Milestone 1",
+    "section": "Expectations",
+    "text": "Expectations\n\nEveryone should contribute equally to all aspects of the project (e.g., code, writing, project management). This should be evidenced by a roughly equal number of commits, pull request reviews and participation in communication via GitHub issues.\nAfter the repository is set-up, each group member should work in a GitHub flow workflow; where they create branches for each feature or fix, which are reviewed and critiqued by at least one other teammate before the the pull request is accepted.\nYou should be committing to git and pushing to GitHub.com every time you work on this project.\nGit commit messages should be meaningful. These will be marked. It’s OK if one or two are less meaningful, but most should be.\nUse GitHub for project-related communication.\n\nUse GitHub issues to communicate with team mates (as opposed to email or Slack).\nCreate project boards using GitHub and link tasks to issues.\nCreate GitHub milestones to group related issues. In particular, make a milestone for this milestone called milestone1 and put all the relevant issues linked to it.\n\nUse proper grammar and full sentences throughout the project, especially in your README.",
+    "crumbs": [
+      "Textbook",
+      "Week 1",
+      "Milestone 1"
     ]
   },
   {
@@ -425,8 +581,7 @@
     "text": "How to exploit practices from collaborative software development techniques in data scientific workflows. Appropriate use of the software life cycle, unit testing / continuous integration, and packaging for use by others.",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -437,8 +592,7 @@
     "text": "Learning Outcomes\nBy the end of the course, students are expected to be able to:\n\ncomplete a project that demonstrates appropriate use of collaborative software development processes and tools, including:\n\npackaging code for use by others, including the specification of dependencies/requirements\nusing advanced distributed version control workflows and features (e.g., GitHub flow, master branch protection, code reviews, project boards and issue tracking) to effectively manage a multi-person project\nwriting comprehensive test suites\ncarrying out continuous integration via GitHub Actions\ndeploying packaged software using semantic versioning\nwriting clear and helpful documentation\nselecting software licenses that best suit the project\ncritically evaluating work of others and providing constructive feedback\n\n\nSee here for lecture-by-lecture learning objectives",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -449,8 +603,7 @@
     "text": "Teaching Team\n\n\n\n\n\n\n\n\n\nSection\nPosition\nName\nSlack Handle\n\n\n\n\n001\nLecture & Lab Instructor\nTiffany Timbers\n@tiff\n\n\n002\nLecture & Lab Instructor\nDaniel Chen\n@Daniel (Instructor)",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -458,11 +611,10 @@
     "href": "index.html#deliverables",
     "title": "DSCI 524: Collaborative Software Development",
     "section": "Deliverables",
-    "text": "Deliverables\nThis is a project-based course where you will work collaboratively in groups to develop a Python software package. In lecture and lab, we’ll work on the skills and concepts that you need to learn to complete the project. You will work in randomly assigned groups of four for the project milestones. There are also some individual weekly assignments that act as stepping stones to the project milestones. Finally, because collaboration is so important in data science, we will be using a team work multiplier to adjust individual grades. A combination of peer evaluation and GitHub history will be used to evaluate this.\n\n\n\n\n\n\n\n\nAssessment\nweight\nDeadline\n\n\n\n\niClicker\n3%\nEvery lecture\n\n\nMilestone 1: Coming up with a topic, and setting up package structure & function specification and documentation\n15%\n2024-01-11 18:00 PT\n\n\nIndividual assignment - Create your own toy Python and R packages (graded for completion)\n5%\n2024-01-11 18:00 PT\n\n\nMilestone 2: writing the code and tests for your package\n30%\n2024-01-18 18:00 PT\n\n\nMilestone 3: package documentation\n15%\n2024-01-26 11:59 PT\n\n\nMilestone 4: continuous integration (and deployment in the case of Python) and improve your package after peer review\n25%\n2024-02-03 23:59 PT\n\n\nIndividual Peer review\n5%\n2024-01-30 23:59 PT\n\n\nTeam work reflection\n2%\n2024-02-04 23:59 PT\n\n\nTeam work multiplier\nfinal grade * multiplier\nNA",
+    "text": "Deliverables\nThis is a project-based course where you will work collaboratively in groups to develop a Python software package. In lecture and lab, we’ll work on the skills and concepts that you need to learn to complete the project. You will work in randomly assigned groups of four for the project milestones. There are also some individual weekly assignments that act as stepping stones to the project milestones. Finally, because collaboration is so important in data science, we will be using a team work multiplier to adjust individual grades. A combination of peer evaluation and GitHub history will be used to evaluate this.\nThe group project is worth 70% in total, spread over its four milestones.\n\n\n\n\n\n\n\n\n\nAssessment\nweight\nDeadline\n\n\n\n\nIn-class quizzes (best 5 of 7)\n5%\nIn class\n\n\nWeek 1: Python package tutorial (individual, graded for completion)\n5%\nTBD\n\n\nWeek 1: Find & label pull requests as thoughtful and helpful or not (individual)\n5%\nTBD\n\n\nWeek 1: Group project Milestone 1: coming up with a topic, setting up package structure, function specification and documentation, and a teamwork contract\n10%\nTBD\n\n\nWeek 2: Group project Milestone 2: writing the code and tests for your package\n20%\nTBD\n\n\nWeek 3: Group project Milestone 3: package documentation\n20%\nTBD\n\n\nWeek 4: Individual peer review\n10%\nTBD\n\n\nWeek 4: Group project Milestone 4: continuous integration (and deployment in the case of Python) and improve your package after peer review\n20%\nTBD\n\n\nWeek 4: Team work reflection\n5%\nTBD\n\n\nWeek 4: Bonus: R package tutorial (individual, graded for completion)\n+1%\nTBD\n\n\nTeam work multiplier\nfinal grade * multiplier\nNA",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -473,8 +625,7 @@
     "text": "Lecture Schedule - under construction!\nLecture notes: https://ubc-dsci.github.io/reproducible-and-trustworthy-workflows-for-data-science/\n\n\n\nLecture\nTopic\nLecture notes\nAdditional readings and resources\n\n\n\n\n1\nIntroduction to R & Python packages\nIntroduction to R & Python packages\nPackage structure and state (Python) & Package structure and state (R)\n\n\n2\nIntroduction to collaborative software development\nProject management using GitHub\nGitHub project boards, GitHub project milestones, GitHub pull request reviews, About protected branches\n\n\n3\nPyTest\nPytest\nTesting in Python, pytest docs\n\n\n4\nTesting coverage\nCode coverage\nTBD\n\n\n5\nContinuous integration (CI) via GitHub Actions\nContinuous Integration CI+Python\nGitHub Actions docs, Github actions with R, Continuous integration (Python)\n\n\n6\nContinuous deployment, versioning & package documentation\nCD: Python Documentation\nSemantic versioning, R: Object Documentation, R: Vignettes, pkgdown, Documentation (Python)\n\n\n7\nPublishing your package on the package indices (CRAN & PyPI), and peer review of data science R & Python packages\nPackage Publishing: Python\nrOpenSci Packages: Development, Maintenance, and Peer Review, The pyOpenSci Developer Guide\n\n\n8\nCopyright & Licenses\nCopyright and Licenses\nWho owns the code?",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -485,8 +636,7 @@
     "text": "Textbooks:\n\nPython packages by Tomas Beuzen and Tiffany Timbers\nR packages by Hadley Wickham and Jenny Bryan",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -497,8 +647,7 @@
     "text": "Class Schedule & office hours\nSee calendar.",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -506,11 +655,10 @@
     "href": "index.html#policies",
     "title": "DSCI 524: Collaborative Software Development",
     "section": "Policies",
-    "text": "Policies\nStudents are expected to attend 100% of their scheduled lab hours and attendance will be taken at the beginning of each lab session. Students must make formal requests for academic concession in the event that they cannot attend a lab session by filling out this academic concession form and sending it to the course instructor. Applying for academic concession does not promise the granting of academic concession. Each application will be evaluated in the context of UBC’s Academic concession policy. Students missing more than 25% of the total scheduled lab hours for a course without having received an academic concession will receive a possible maximum course grade of 50% and an “F” standing for the course on the transcript.\nFor all other policies, please see the general MDS policies.\n\nAuthors: Tiffany A. Timbers, Varada Koltahar, Florencia D’Andrea, Daniel Chen",
+    "text": "Policies\n\n\n\n\n\n\n\nWarningLab attendance is mandatory\n\n\n\nStudents are expected to attend 100% of their scheduled lab hours and attendance will be taken at the beginning of each lab session. Students must make formal requests for academic concession in the event that they cannot attend a lab session by filling out this academic concession form and sending it to the course instructor. Applying for academic concession does not promise the granting of academic concession. Each application will be evaluated in the context of UBC’s Academic concession policy. Students missing more than 20% of the total scheduled lab hours for a course without having received an academic concession will receive a possible maximum course grade of 67%.\n\n\nFor all other policies, please see the general MDS policies.\n\nAuthors: Tiffany A. Timbers, Varada Koltahar, Florencia D’Andrea, Daniel Chen",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   },
   {
@@ -521,8 +669,7 @@
     "text": "License:\nSoftware licensed under the MIT License, non-software content licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) License. See the license file for more information.",
     "crumbs": [
       "Textbook",
-      "Syllabus",
-      "DSCI 524: Collaborative Software Development"
+      "Syllabus"
     ]
   }
 ]

@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -116,7 +151,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../release/individual_assignment/individual_assignment.html">Assessments</a></li><li class="breadcrumb-item"><a href="../../release/team_work/team_work.html">Team project reflection</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../release/peer_review/peer_review.html">Week 4</a></li><li class="breadcrumb-item"><a href="../../release/team_work/team_work.html">Teamwork reflection</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -136,30 +171,28 @@ ul.task-list li input[type="checkbox"] {
         </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Syllabus</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Syllabus</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Week 1</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">DSCI 524: Collaborative Software Development</span></a>
+  <a href="../../release/python_tutorial/python_tutorial.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Python package tutorial</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-2-label">Assessments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../release/individual_assignment/individual_assignment.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Individual assignment</span></a>
+  <a href="../../release/label_prs/label_prs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Find &amp; label PRs</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -170,20 +203,50 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../../release/teamwork_contract/teamwork_contract.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Teamwork contract</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Week 2</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../../release/milestone2/milestone2.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Milestone 2</span></a>
   </div>
 </li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Week 3</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../release/milestone3/milestone3.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Milestone 3</span></a>
   </div>
 </li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Week 4</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../release/peer_review/peer_review.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Peer review: Constructively reviewing packages</span></a>
+ <span class="menu-text">Peer review</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -195,7 +258,13 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../release/team_work/team_work.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Team project reflection</span></a>
+ <span class="menu-text">Teamwork reflection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../release/r_tutorial/r_tutorial.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">R package tutorial (bonus)</span></a>
   </div>
 </li>
       </ul>
@@ -210,14 +279,17 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#submission" id="toc-submission" class="nav-link active" data-scroll-target="#submission">Submission</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link active" data-scroll-target="#summary">Summary</a></li>
+  <li><a href="#how-to-use-the-template" id="toc-how-to-use-the-template" class="nav-link" data-scroll-target="#how-to-use-the-template">How to use the template</a></li>
+  <li><a href="#template" id="toc-template" class="nav-link" data-scroll-target="#template">Template</a></li>
+  <li><a href="#submission-instructions" id="toc-submission-instructions" class="nav-link" data-scroll-target="#submission-instructions">Submission instructions</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../release/individual_assignment/individual_assignment.html">Assessments</a></li><li class="breadcrumb-item"><a href="../../release/team_work/team_work.html">Team project reflection</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../release/peer_review/peer_review.html">Week 4</a></li><li class="breadcrumb-item"><a href="../../release/team_work/team_work.html">Teamwork reflection</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Team project reflection</h1>
 </div>
@@ -236,141 +308,123 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>The purpose of this individual report is to give you an avenue to present your viewpoint as to how the project went, how the group worked together, and your role in the group. Each group member must complete this form to report on the contributions of <strong>yourself</strong> and the other group members. That information can, if needed, be used to adjust final grades of individuals. This is a private report, meaning that none of your classmates will see this report.</p>
-<p>Evaluate each member of your group by writing the number that best reflects the extent to which they participated, prepared, helped the group excel, and was a team player. Use the following ratings:</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Rating</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>4</td>
-<td>Usually (over 90% of the time)</td>
-</tr>
-<tr class="even">
-<td>3</td>
-<td>Frequently (more often than not)</td>
-</tr>
-<tr class="odd">
-<td>2</td>
-<td>Sometimes (less than half the time)</td>
-</tr>
-<tr class="even">
-<td>1</td>
-<td>Rarely (never or once in a great while)</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Preparation.</strong> Prepared for group meetings and presentations; has spent time becoming familiar with the material relevant for the project; understands the project’s goal and expectations; does what they say they will do on time;<br>
-attends and is on time to group meetings and presentations.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Group member name</th>
-<th>Preparation rating</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p><strong>Participation &amp; communication.</strong><br>
-Articulates ideas effectively when speaking or writing; work is without grammatical errors; listens to others; encourages others to talk.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Group member name</th>
-<th>Participation &amp; communication rating</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p><strong>Helps group excel.</strong><br>
-Expresses great interest in group success by evaluating ideas and suggestions; initiates problem solving; influences and encourages others to set up high standards; doesn’t accept just any idea but looks for the best ideas; stays motivated from beginning to end of project.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Group member name</th>
-<th>Helps group excel rating</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p><strong>Team player (cooperation).</strong> Knows when to be a leader and a follower; keeps an open mind; compromises when appropriate; can take criticism; respects others.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Group member name</th>
-<th>Team player (cooperation) rating</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p>Below, briefly describe the specific contribution(s) each team member (<strong>including yourself</strong>) made to your project. Point form is fine. Specifically, comment on the following areas:</p>
-<ul>
-<li>how the team worked together as a whole, including:
-<ul>
-<li>what was your role in the group? That is, what sort of things did you do to contribute to the evolution of the project?</li>
-<li>what were the roles of others in your group?</li>
-</ul></li>
-<li>what went well and poorly throughout the team project experience?</li>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>This is a short, <strong>private</strong> report on how your team project went: your teammates never see it. You rate <strong>yourself and each teammate</strong>, and describe what everyone contributed. We read it alongside your GitHub history to set the team work multiplier (see <a href="../../index.html#deliverables">Deliverables</a> in the syllabus).</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Deadline: TBD
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Please do this <strong>after</strong> you submit the final version of Milestone 4. Take a deep breath, have some hot chocolate and get a good night’s sleep. Then reflect with a fresh mind, and submit it by the deadline.</p>
+</div>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox">Copy the <a href="#template">template</a> into a file named <code>teamwork-reflection.qmd</code></label></li>
+<li><label><input type="checkbox">Rate every team member, <strong>including yourself</strong>, from 1 to 4 in four areas</label></li>
+<li><label><input type="checkbox">Describe each person’s contributions and how the team worked</label></li>
+<li><label><input type="checkbox">Render it to PDF and submit it on Gradescope</label></li>
 </ul>
-<section id="submission" class="level2">
-<h2 class="anchored" data-anchor-id="submission">Submission</h2>
-<p>When you have filled this out, please render the document as a PDF and submit it to Gradescope.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Keep it private
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Save the file <strong>outside your package repository</strong> and never push it to GitHub: your teammates can see everything there. Write it in your own words, and keep your teammates’ information out of AI tools.</p>
+</div>
+</div>
+</section>
+<section id="how-to-use-the-template" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-use-the-template">How to use the template</h2>
+<ol type="1">
+<li><p>Create a file named <code>teamwork-reflection.qmd</code> in a folder outside your package repository.</p></li>
+<li><p>Copy the template below and paste it into <code>teamwork-reflection.qmd</code>.</p></li>
+<li><p>Replace everything in <code>[square brackets]</code>. Point form is fine for the questions: a few honest, specific points are better than long paragraphs.</p></li>
+<li><p>Render it to PDF from the terminal:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render teamwork-reflection.qmd</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>This creates <code>teamwork-reflection.pdf</code> next to it. The template uses Quarto’s built-in Typst format, so you do not need LaTeX installed.</p></li>
+</ol>
+</section>
+<section id="template" class="level2">
+<h2 class="anchored" data-anchor-id="template">Template</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Team project reflection"</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "DSCI 524, group [NUMBER]"</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="an">author:</span><span class="co"> "[YOUR NAME]"</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> today</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> typst</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="fu">## 1. Ratings</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>Rate every team member, including yourself, from 1 to 4 in each area:</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**4**: usually (over 90% of the time)</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**3**: frequently (more often than not)</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**2**: sometimes (less than half the time)</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**1**: rarely (never or once in a great while)</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>The four areas:</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Preparation:** prepares for meetings; knows the material and the project's goals;</span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>  does what they say they will do, on time; comes to meetings on time.</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Participation and communication:** explains ideas clearly in speech and writing;</span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>  listens to others; encourages others to talk.</span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Helps the group excel:** cares about the team's success; weighs ideas and looks for the best one;</span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a>  starts solving problems; keeps the standard high; stays motivated to the end.</span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>**Team player (cooperation):** knows when to lead and when to follow; keeps an open mind;</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>  compromises when it makes sense; takes criticism; respects others.</span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Name                   <span class="pp">|</span> Preparation <span class="pp">|</span> Participation &amp; communication <span class="pp">|</span> Helps group excel <span class="pp">|</span> Team player <span class="pp">|</span></span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a><span class="pp">|------------------------|-------------|-------------------------------|-------------------|-------------|</span></span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">YOUR NAME</span><span class="co">]</span> (me)       <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>                         <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>             <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span></span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">TEAM MEMBER 2</span><span class="co">]</span>        <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>                         <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>             <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span></span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">TEAM MEMBER 3</span><span class="co">]</span>        <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>                         <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>             <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span></span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">TEAM MEMBER 4</span><span class="co">]</span>        <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>                         <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>             <span class="pp">|</span> <span class="co">[</span><span class="ot">1-4</span><span class="co">]</span>       <span class="pp">|</span></span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- Delete the TEAM MEMBER 4 row for a team of three. --&gt;</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a><span class="fu">## 2. Contributions</span></span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>**My role and what I did for the project:**</span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">...</span><span class="co">]</span></span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a>**Role and contributions of [TEAM MEMBER 2]:**</span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">...</span><span class="co">]</span></span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>**Role and contributions of [TEAM MEMBER 3]:**</span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">...</span><span class="co">]</span></span>
+<span id="cb2-51"><a href="#cb2-51" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a>**Role and contributions of [TEAM MEMBER 4]:** <span class="co">&lt;!-- delete for a team of three --&gt;</span></span>
+<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-54"><a href="#cb2-54" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">...</span><span class="co">]</span></span>
+<span id="cb2-55"><a href="#cb2-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a><span class="fu">## 3. How the team worked together</span></span>
+<span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a>**What went well:**</span>
+<span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">...</span><span class="co">]</span></span>
+<span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a>**What went poorly, and what we could have done differently:**</span>
+<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-64"><a href="#cb2-64" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">...</span><span class="co">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="submission-instructions" class="level2">
+<h2 class="anchored" data-anchor-id="submission-instructions">Submission instructions</h2>
+<p>Upload <code>teamwork-reflection.pdf</code> to Gradescope.</p>
 
 
 </section>
