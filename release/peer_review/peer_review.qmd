@@ -51,12 +51,17 @@ The [reviewer assignments](https://github.ubc.ca/mds-2026-27/lab-sections/blob/m
 1.  Find the package you review in the [reviewer assignments](https://github.ubc.ca/mds-2026-27/lab-sections/blob/main/peer_review_block4_2026-27.csv),
     then find that team's issue in [software-review-2027](https://github.com/UBC-MDS-2026-27/software-review-2027/issues).
     If the team hasn't opened an issue by the end of the lab, contact them.
-2.  Read the package's `README` and documentation, install it and try it out,
-    and read the code and tests in its repository.
+2.  Review the team's **Milestone 3 release** (the latest GitHub release in their repository),
+    so every reviewer sees the same version.
+    Read its `README` and docstrings, install it and try it out,
+    and read the code, tests and continuous integration workflows.
 3.  Write your review as a comment in their issue:
     copy the [pyOpenSci peer review template](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html#peer-review-template) into your comment,
     check the boxes, then write **at least 5 pieces of constructive feedback** under **Review Comments**.
     Some overlap with the other reviewer is fine, but **at least 2 feedback must be unique ones (i.e., no other reviewer made the same comment)**.
+    The vignette and the Read the Docs site are due in Milestone 4:
+    mark the template's documentation items you can't check yet as "in progress (Milestone 4)".
+    Comments on the documentation that already exists are welcome.
 4.  If the team replies, answer them: discussion in the issue is welcome.
 
 ::: {.callout-tip collapse="true"}

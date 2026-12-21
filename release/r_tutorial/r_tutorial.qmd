@@ -14,6 +14,6 @@ It is a bonus worth 1% of your course grade, graded for completion.
 
 ## Submission Instructions
 
-You will submit a PDF to Gradescope for this individual assignment that includes:
+On Gradescope, enter (there is no PDF to upload):
 
 1.  the URL of the GitHub.com repository containing your toy/practice package in the R programming language

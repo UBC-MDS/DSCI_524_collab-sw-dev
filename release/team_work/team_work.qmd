@@ -12,7 +12,7 @@ editor_options:
 
 This is a short, **private** report on how your team project went: your teammates never see it.
 You rate **yourself and each teammate**, and describe what everyone contributed.
-We read it alongside your GitHub history to set the team work multiplier
+We read it alongside your GitHub history to set the teamwork multiplier
 (see [Deliverables](../../index.qmd#deliverables) in the syllabus).
 
 ::: {.callout-important}
