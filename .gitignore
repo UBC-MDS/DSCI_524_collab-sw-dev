@@ -1,1 +1,7 @@
 **.DS_Store
+
+# Rendered site: GitHub Actions builds it into the gh-pages branch
+/docs/
+/.quarto/
+
+**/*.quarto_ipynb

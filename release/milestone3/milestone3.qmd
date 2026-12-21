@@ -38,14 +38,7 @@ Here are some examples of good vignettes/tutorials:
 
 Make sure you tell your users about the status of your docs and where they can view a rendered version! The easiest way to do this is to add the ReadtheDocs status button to your packages `README.md` file. You can find this under your project on ReadtheDocs by clicking the "i" icon beside the badge (see image below):
 
-```{r, include=FALSE}
-here::i_am("milestone3.qmd")
-```
-
-```{r, out.width="100%", echo=FALSE}
-
-knitr::include_graphics(here::here("img/rtd-button.png"))
-```
+![](img/rtd-button.png){width="100%" fig-alt="A ReadtheDocs project overview page. Next to the 'docs passing' badge, the 'i' icon (tooltip 'Get this badge') is circled, with an arrow to the panel it opens, which lists the badge code in reStructuredText, Markdown and HTML."}
 
 #### Quality expectations
 

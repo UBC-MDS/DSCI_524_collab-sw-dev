@@ -1,0 +1,39 @@
+on:
+  pull_request:
+    branches: main
+    types: [opened, reopened, synchronize, closed]
+
+name: Quarto PR Preview
+
+# one preview build per PR at a time
+concurrency: preview-${{ github.ref }}
+
+jobs:
+  preview:
+    runs-on: macos-latest # ubuntu-latest windows-latest
+    permissions:
+      contents: write # push the preview to gh-pages
+      pull-requests: write # comment the preview link on the PR
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      # The build steps are skipped when the PR closes;
+      # the last step then removes the preview.
+      - name: Set up Quarto
+        if: github.event.action != 'closed'
+        uses: quarto-dev/quarto-actions/setup@8a96df13519ee81fd526f2dfca5962811136661b # v2.2.0
+
+      # The site has no executable code, so Quarto needs no R or Python.
+      # Renders into docs/ (output-dir in _quarto.yml)
+      - name: Render Quarto
+        if: github.event.action != 'closed'
+        uses: quarto-dev/quarto-actions/render@8a96df13519ee81fd526f2dfca5962811136661b # v2.2.0
+
+      # Deploys docs/ to gh-pages under pr-preview/pr-<N>/ and comments the link,
+      # or removes the preview when the PR closes.
+      - name: Deploy PR preview
+        # third-party action with write access: pin the SHA, not the moving v1 tag
+        uses: rossjrw/pr-preview-action@873417d2df72380da1f3978378fb58560bcde976 # v1.8.2
+        with:
+          source-dir: docs
