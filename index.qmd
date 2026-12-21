@@ -31,17 +31,23 @@ See [here](lecture_learning_objectives.md) for lecture-by-lecture learning objec
 
 This is a project-based course where you will work collaboratively in groups to develop a Python software package. In lecture and lab, we'll work on the skills and concepts that you need to learn to complete the project. You will work in randomly assigned groups of four for the project milestones. There are also some individual weekly assignments that act as stepping stones to the project milestones. Finally, because collaboration is so important in data science, we will be using a team work multiplier to adjust individual grades. A combination of peer evaluation and GitHub history will be used to evaluate this.
 
-| Assessment                                                                                                            | weight                    | Deadline                |
-|-----------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------------|
-| iClicker                                                                                                              | 3%                        | Every lecture           |
-| Milestone 1: Coming up with a topic, and setting up package structure & function specification and documentation      | 15%                       | 2024-01-11 18:00 PT     |
-| Individual assignment - Create your own toy Python and R packages (graded for completion)                             | 5%                        | 2024-01-11 18:00 PT     |
-| Milestone 2: writing the code and tests for your package                                                              | 30%                       | 2024-01-18 18:00 PT     |
-| Milestone 3: package documentation                                                                                    | 15%                       | 2024-01-26 11:59 PT     |
-| Milestone 4: continuous integration (and deployment in the case of Python) and improve your package after peer review | 25%                       | **2024-02-03 23:59 PT** |
-| Individual Peer review                                                                                                | 5%                        | **2024-01-30 23:59 PT** |
-| Team work reflection                                                                                                  | 2%                        | **2024-02-04 23:59 PT** |
-| Team work multiplier                                                                                                  | final grade \* multiplier | NA                      |
+The group project is worth 70% in total, spread over its four milestones.
+
+<!-- TODO 2026-27: fill in the deadlines. -->
+
+| Assessment                                                                                                                               | weight                    | Deadline      |
+|------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------|
+| In-class quizzes (best 5 of 7)                                                                                                           | 5%                        | In class      |
+| Week 1: Python package tutorial (individual, graded for completion)                                                                      | 5%                        | TBD           |
+| Week 1: Find & label pull requests as thoughtful and helpful or not (individual)                                                         | 5%                        | TBD           |
+| Week 1: Group project Milestone 1: coming up with a topic, setting up package structure, function specification and documentation, and a teamwork contract | 10%                       | TBD           |
+| Week 2: Group project Milestone 2: writing the code and tests for your package                                                           | 20%                       | TBD           |
+| Week 3: Group project Milestone 3: package documentation                                                                                 | 20%                       | TBD           |
+| Week 4: Individual peer review                                                                                                           | 10%                       | TBD           |
+| Week 4: Group project Milestone 4: continuous integration (and deployment in the case of Python) and improve your package after peer review | 20%                       | TBD           |
+| Week 4: Team work reflection                                                                                                             | 5%                        | TBD           |
+| Week 4: Bonus: R package tutorial (individual, graded for completion)                                                                    | +1%                       | TBD           |
+| Team work multiplier                                                                                                                     | final grade \* multiplier | NA            |
 
 ## Lecture Schedule - under construction!
 
@@ -69,7 +75,23 @@ See [calendar](https://ubc-mds.github.io/calendar/).
 
 ## Policies
 
-Students are expected to attend 100% of their scheduled lab hours and attendance will be taken at the beginning of each lab session. Students must make formal requests for academic concession in the event that they cannot attend a lab session by filling out this [academic concession form](https://github.com/UBC-MDS/UBC-MDS.github.io/blob/master/img/Template%20-%20In-Term%20Academic%20Concessions%20Self%20Declaration.pdf?raw=1) and sending it to the course instructor. Applying for academic concession does not promise the granting of academic concession. Each application will be evaluated in the context of [UBC's Academic concession policy](https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/academic-concession). Students missing more than 25% of the total scheduled lab hours for a course without having received an academic concession will receive a possible maximum course grade of 50% and an “F” standing for the course on the transcript.
+<!-- The teamwork contract template (release/teamwork_contract/teamwork_contract.qmd)
+     restates the lab attendance rule below: change both together. -->
+
+:::{.callout-warning}
+
+## Lab attendance is mandatory
+
+Students are expected to attend 100% of their scheduled lab hours
+and attendance will be taken at the beginning of each lab session.
+Students must make formal requests for academic concession in the event that they cannot attend a lab session by filling out this [academic concession form](https://github.com/UBC-MDS/UBC-MDS.github.io/blob/master/img/Template%20-%20In-Term%20Academic%20Concessions%20Self%20Declaration.pdf?raw=1)
+and sending it to the course instructor.
+Applying for academic concession does not promise the granting of academic concession.
+Each application will be evaluated in the context of [UBC's Academic concession policy](https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/academic-concession).
+Students missing more than **20% of the total scheduled lab hours** for a course
+without having received an academic concession will receive a possible maximum course grade of 67%.
+
+:::
 
 For all other policies, please see the general [MDS policies](https://ubc-mds.github.io/policies/).
 
