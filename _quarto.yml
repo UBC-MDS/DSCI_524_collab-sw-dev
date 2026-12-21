@@ -15,18 +15,36 @@ website:
     style: "docked"
     search: true
     contents:
-      - section: "Syllabus"
+      - href: index.qmd
+        text: Syllabus
+      - section: "Week 1"
         contents:
-          - index.qmd
-      - section: "Assessments"
+          - href: release/python_tutorial/python_tutorial.qmd
+            text: "Python package tutorial"
+          - href: release/label_prs/label_prs.qmd
+            text: "Find & label PRs"
+          - href: release/milestone1/milestone1.qmd
+            text: "Milestone 1"
+          - href: release/teamwork_contract/teamwork_contract.qmd
+            text: "Teamwork contract"
+      - section: "Week 2"
         contents:
-          - release/individual_assignment/individual_assignment.qmd
-          - release/milestone1/milestone1.qmd
-          - release/milestone2/milestone2.qmd
-          - release/milestone3/milestone3.qmd
-          - release/peer_review/peer_review.qmd
-          - release/milestone4/milestone4.qmd
-          - release/team_work/team_work.qmd
+          - href: release/milestone2/milestone2.qmd
+            text: "Milestone 2"
+      - section: "Week 3"
+        contents:
+          - href: release/milestone3/milestone3.qmd
+            text: "Milestone 3"
+      - section: "Week 4"
+        contents:
+          - href: release/peer_review/peer_review.qmd
+            text: "Peer review"
+          - href: release/milestone4/milestone4.qmd
+            text: "Milestone 4"
+          - href: release/team_work/team_work.qmd
+            text: "Teamwork reflection"
+          - href: release/r_tutorial/r_tutorial.qmd
+            text: "R package tutorial (bonus)"
 
 format:
   html:

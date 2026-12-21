@@ -1,0 +1,180 @@
+---
+title: "Teamwork contract"
+editor_options:
+  markdown:
+    wrap: sentence
+---
+
+[Milestone 1](../milestone1/milestone1.qmd) asks your team to draft a teamwork contract.
+Below is a Quarto template to start from.
+It is based on a contract a past MDS team wrote for their DSCI 524 group project.
+
+You also wrote a contract in DSCI 522: bring what you learned from it.
+Reflect on what went well and what didn't in your last group project,
+and build new ways of working into this contract to improve your group project experience this block.
+
+## How to use the template
+
+1.  Create a file named `team-contract.qmd`.
+    The contract is fairly personal,
+    so **do not push it to your public package repository**.
+2.  Copy the template below (the button at the top right of the block copies it)
+    and paste it into `team-contract.qmd`.
+3.  Replace everything in `[square brackets]`.
+    The template is a starting point, not a form:
+    change, add or remove anything so it describes how *your* team will work.
+    Talk it through as a team before you write it down.
+    A contract that is mostly the template with the brackets filled in will lose marks.
+4.  **Every team member** reads the [syllabus](../../index.qmd),
+    including the [lab attendance policy](../../index.qmd#policies),
+    then writes their name and the date in the **Acknowledgement** section at the end.
+    Keep this section in your contract.
+5.  Render it to PDF from the terminal:
+
+    ``` bash
+    quarto render team-contract.qmd
+    ```
+
+    This creates `team-contract.pdf` next to it.
+    The template uses Quarto's built-in Typst format,
+    so you do not need LaTeX installed.
+6.  Upload `team-contract.pdf` to Gradescope with your Milestone 1 submission.
+
+## Template
+
+``` markdown
+---
+title: "Team contract"
+subtitle: "DSCI 524, group [NUMBER]"
+author:
+  - "[TEAM MEMBER 1]"
+  - "[TEAM MEMBER 2]"
+  - "[TEAM MEMBER 3]"
+  - "[TEAM MEMBER 4]" # delete this line for a team of three
+date: today
+format: typst
+---
+
+## Expectations
+
+The time expected for group members to work on DSCI 524
+will be a maximum of [NUMBER] hours a week,
+unless all the team members agree to lengthen the time expected.
+If team members cannot complete their sections within the maximum hours,
+members should give notice on Slack at least 24 hours before the group submission deadline
+to see if work should be redistributed or if the expected time should be increased.
+
+All submissions are expected to meet the criteria of the milestones
+as set out in the instructions.
+This includes making sure all functions work,
+creating tests for all our functions,
+documenting them,
+and using proper grammar in written submissions.
+
+## Work distribution
+
+At each weekly meeting, we will split the milestone into small tasks,
+open a GitHub issue for each one, and assign it to a team member.
+Over the course, everyone should do a similar amount of
+coding, testing, documentation, and reviewing.
+[DESCRIBE HOW YOUR TEAM WILL MAKE SURE THE WORK STAYS FAIR,
+E.G., EACH MEMBER OWNS A FUNCTION AND ITS TESTS,
+AND WE ROTATE WHO WORKS ON DOCUMENTATION AND CONTINUOUS INTEGRATION.]
+
+## Availability
+
+Team members are not available at the following times:
+
+- [TEAM MEMBER 1]: [E.G., EVENINGS AFTER 8 PM, SUNDAYS]
+- [TEAM MEMBER 2]: [...]
+- [TEAM MEMBER 3]: [...]
+- [TEAM MEMBER 4]: [...]
+
+We will not expect replies or reviews from someone during their unavailable times.
+
+## Meetings
+
+Meeting times were established during the initial team meeting held on [DATE].
+Meetings will be held [PLACE, OR ONLINE ON ...] at the following times:
+
+- [DAY]: [TIME]
+- [DAY]: [TIME] (if needed)
+
+The group will have a second formal meeting during the DSCI 524 lab on [DAY] at [TIME].
+All members are expected to attend the meetings.
+If a member cannot make a meeting,
+written notice must be given 24 hours before the meeting to discuss alternative options.
+
+## Communication
+
+All project discussion outside of meetings will happen in GitHub issues:
+ideas, suggestions, decisions, splitting up tasks, and meeting notes.
+Work is submitted and reviewed through pull requests.
+Slack is only for scheduling meetings and quick informal messages.
+If an important decision is made on Slack, we will record it in a GitHub issue.
+
+## Reviews
+
+All members are expected to submit a pull request for their work
+on the package's repository on GitHub.com.
+Members are expected to add teammates as reviewers,
+so that every pull request is reviewed by another teammate.
+Pull requests should be reviewed within [NUMBER] hours after creation.
+
+## Use of AI
+
+[DESCRIBE IF AND HOW YOUR TEAM WILL USE GENERATIVE AI (E.G., CHATGPT, CLAUDE, COPILOT),
+AND FOR WHAT KINDS OF TASKS.]
+Every team member is responsible for understanding and checking
+any code or text they submit, whether or not AI helped write it.
+Pull requests and GitHub issues are opened by team members, never by an AI agent or chat bot.
+We may use AI agents to help double-check the code before merging pull requests,
+but ultimately it is human reviewers who make the final decisions and merge the pull requests.
+
+## Roles
+
+There are two roles team members will be responsible for each week:
+
+1. Scribe:
+    - Responsible for taking notes at the meetings and in-class lab sessions,
+      and adding them as a GitHub issue.
+    - Responsible for sharing all notes and in-class activities with teammates.
+2. Proof-reader:
+    - Responsible for doing a final check of the submission before the deadline,
+      to make sure all requirements are satisfied.
+
+Roles will be rotated each week, so that each team member does each role at least once.
+
+## Deadlines
+
+Deadlines for individual items will be assigned during meetings.
+The proof-reader will review the work on [DAY]
+and ensure that the final version is ready for submission,
+and will create the required GitHub release.
+
+## Breach of contract
+
+Failure to follow the team contract will result in a three-step warning system:
+
+1. A written Slack notice that outlines the violation of the team contract
+   and reminds the member of the team contract's conditions.
+2. A meeting to discuss the behaviour,
+   after which the member writes an agreement to follow the team contract.
+3. Reaching out to the lab instructor or TAs about the issues with the teammate.
+
+## Acknowledgement
+
+By writing our names below, each of us confirms that we have read
+the [DSCI 524 syllabus](https://ubc-mds.github.io/DSCI_524_collab-sw-dev/),
+including its [lab attendance policy](https://ubc-mds.github.io/DSCI_524_collab-sw-dev/#policies):
+we are expected to attend 100% of our scheduled lab hours,
+and missing more than 20% of them without an academic concession
+means a maximum course grade of 67%.
+
+| Team member     | Date   |
+|-----------------|--------|
+| [TEAM MEMBER 1] | [DATE] |
+| [TEAM MEMBER 2] | [DATE] |
+| [TEAM MEMBER 3] | [DATE] |
+| [TEAM MEMBER 4] | [DATE] |
+```

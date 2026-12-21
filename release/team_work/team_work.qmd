@@ -3,63 +3,123 @@ title: "Team project reflection"
 format:
   html:
     toc: true
+editor_options:
+  markdown:
+    wrap: sentence
 ---
 
-The purpose of this individual report is to give you an avenue to present your viewpoint as to how the project went, how the group worked together, and your role in the group. Each group member must complete this form to report on the contributions of **yourself** and the other group members. That information can, if needed, be used to adjust final grades of individuals. This is a private report, meaning that none of your classmates will see this report.
+## Summary
 
-Evaluate each member of your group by writing the number that best reflects the extent to which they participated, prepared, helped the group excel, and was a team player. Use the following ratings:
+This is a short, **private** report on how your team project went: your teammates never see it.
+You rate **yourself and each teammate**, and describe what everyone contributed.
+We read it alongside your GitHub history to set the team work multiplier
+(see [Deliverables](../../index.qmd#deliverables) in the syllabus).
 
-| Rating | Description                             |
-|--------|-----------------------------------------|
-| 4      | Usually (over 90% of the time)          |
-| 3      | Frequently (more often than not)        |
-| 2      | Sometimes (less than half the time)     |
-| 1      | Rarely (never or once in a great while) |
+::: {.callout-important}
+## Deadline: TBD
 
-**Preparation.** Prepared for group meetings and presentations; has spent time becoming familiar with the material relevant for the project; understands the project's goal and expectations; does what they say they will do on time;\
-attends and is on time to group meetings and presentations.
+Please do this **after** you submit the final version of Milestone 4.
+Take a deep breath, have some hot chocolate and get a good night's sleep.
+Then reflect with a fresh mind, and submit it by the deadline.
+:::
 
-| Group member name | Preparation rating |
-|-------------------|--------------------|
-|                   |                    |
-|                   |                    |
-|                   |                    |
+- [ ] Copy the [template](#template) into a file named `teamwork-reflection.qmd`
+- [ ] Rate every team member, **including yourself**, from 1 to 4 in four areas
+- [ ] Describe each person's contributions and how the team worked
+- [ ] Render it to PDF and submit it on Gradescope
 
-**Participation & communication.**\
-Articulates ideas effectively when speaking or writing; work is without grammatical errors; listens to others; encourages others to talk.
+::: {.callout-important}
+## Keep it private
 
-| Group member name | Participation & communication rating |
-|-------------------|--------------------------------------|
-|                   |                                      |
-|                   |                                      |
-|                   |                                      |
+Save the file **outside your package repository** and never push it to GitHub: your teammates can see everything there.
+Write it in your own words, and keep your teammates' information out of AI tools.
+:::
 
-**Helps group excel.**\
-Expresses great interest in group success by evaluating ideas and suggestions; initiates problem solving; influences and encourages others to set up high standards; doesn't accept just any idea but looks for the best ideas; stays motivated from beginning to end of project.
+## How to use the template
 
-| Group member name | Helps group excel rating |
-|-------------------|--------------------------|
-|                   |                          |
-|                   |                          |
-|                   |                          |
+1.  Create a file named `teamwork-reflection.qmd` in a folder outside your package repository.
+2.  Copy the template below and paste it into `teamwork-reflection.qmd`.
+3.  Replace everything in `[square brackets]`.
+    Point form is fine for the questions: a few honest, specific points are better than long paragraphs.
+4.  Render it to PDF from the terminal:
 
-\pagebreak
+    ``` bash
+    quarto render teamwork-reflection.qmd
+    ```
 
-**Team player (cooperation).** Knows when to be a leader and a follower; keeps an open mind; compromises when appropriate; can take criticism; respects others.
+    This creates `teamwork-reflection.pdf` next to it.
+    The template uses Quarto's built-in Typst format,
+    so you do not need LaTeX installed.
 
-| Group member name | Team player (cooperation) rating |
-|-------------------|----------------------------------|
-|                   |                                  |
-|                   |                                  |
-|                   |                                  |
+## Template
 
-Below, briefly describe the specific contribution(s) each team member (**including yourself**) made to your project. Point form is fine. Specifically, comment on the following areas:
+``` markdown
+---
+title: "Team project reflection"
+subtitle: "DSCI 524, group [NUMBER]"
+author: "[YOUR NAME]"
+date: today
+format: typst
+---
 
--   how the team worked together as a whole, including:
-    -   what was your role in the group? That is, what sort of things did you do to contribute to the evolution of the project?
-    -   what were the roles of others in your group?
--   what went well and poorly throughout the team project experience?
+## 1. Ratings
 
-## Submission
+Rate every team member, including yourself, from 1 to 4 in each area:
 
-When you have filled this out, please render the document as a PDF and submit it to Gradescope.
+- **4**: usually (over 90% of the time)
+- **3**: frequently (more often than not)
+- **2**: sometimes (less than half the time)
+- **1**: rarely (never or once in a great while)
+
+The four areas:
+
+- **Preparation:** prepares for meetings; knows the material and the project's goals;
+  does what they say they will do, on time; comes to meetings on time.
+- **Participation and communication:** explains ideas clearly in speech and writing;
+  listens to others; encourages others to talk.
+- **Helps the group excel:** cares about the team's success; weighs ideas and looks for the best one;
+  starts solving problems; keeps the standard high; stays motivated to the end.
+- **Team player (cooperation):** knows when to lead and when to follow; keeps an open mind;
+  compromises when it makes sense; takes criticism; respects others.
+
+| Name                   | Preparation | Participation & communication | Helps group excel | Team player |
+|------------------------|-------------|-------------------------------|-------------------|-------------|
+| [YOUR NAME] (me)       | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |
+| [TEAM MEMBER 2]        | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |
+| [TEAM MEMBER 3]        | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |
+| [TEAM MEMBER 4]        | [1-4]       | [1-4]                         | [1-4]             | [1-4]       |
+
+<!-- Delete the TEAM MEMBER 4 row for a team of three. -->
+
+## 2. Contributions
+
+**My role and what I did for the project:**
+
+- [...]
+
+**Role and contributions of [TEAM MEMBER 2]:**
+
+- [...]
+
+**Role and contributions of [TEAM MEMBER 3]:**
+
+- [...]
+
+**Role and contributions of [TEAM MEMBER 4]:** <!-- delete for a team of three -->
+
+- [...]
+
+## 3. How the team worked together
+
+**What went well:**
+
+- [...]
+
+**What went poorly, and what we could have done differently:**
+
+- [...]
+```
+
+## Submission instructions
+
+Upload `teamwork-reflection.pdf` to Gradescope.

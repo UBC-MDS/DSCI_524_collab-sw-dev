@@ -1,0 +1,19 @@
+---
+title: "R package tutorial (bonus)"
+---
+
+<!-- TODO 2026-27: placeholder, carried over from last year's individual assignment (R half). -->
+
+## Package software in R
+
+This optional individual assignment gives you practice packaging software in R,
+by following a tutorial to create a toy/practice package.
+It is a bonus worth 1% of your course grade, graded for completion.
+
+1.  Read through and follow the instructions in [The Whole Game](https://r-pkgs.org/whole-game.html) to create a toy/practice package in the R programming language. Push all your work to GitHub.com in a repository under your personal username.
+
+## Submission Instructions
+
+You will submit a PDF to Gradescope for this individual assignment that includes:
+
+1.  the URL of the GitHub.com repository containing your toy/practice package in the R programming language

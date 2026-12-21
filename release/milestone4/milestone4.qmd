@@ -62,7 +62,8 @@ You will be graded on a sliding scale for this, the more improvements you make, 
 
 #### Communicate improvements to reviewers
 
-In the [UBC-MDS/software-review-2025](https://github.com/UBC-MDS/software-review-2025) 
+<!-- TODO 2026-27: best guess at this year's review repository; see release/peer_review/peer_review.qmd -->
+In the [UBC-MDS-2026-27/software-review-2027](https://github.com/UBC-MDS-2026-27/software-review-2027)
 repository,
 thank your reviewers for their feedback 
 and let them know how their feedback led you to improve your package.

@@ -1,0 +1,20 @@
+---
+title: "Python package tutorial"
+---
+
+<!-- TODO 2026-27: placeholder, carried over from last year's individual assignment (Python half). -->
+
+## Package software in Python
+
+This individual assignment gives you practice packaging software in Python,
+by following a tutorial to create a toy/practice package.
+It prepares you to work on your group project for this course.
+It is graded for completion.
+
+1.  Read through and follow the instructions in [How to package a Python](https://py-pkgs.org/03-how-to-package-a-python) to create a toy/practice package in the Python programming language. Note - you only need to publish your package to TestPyPI, not PyPI. Push all your work to GitHub.com in a repository under your personal username.
+
+## Submission Instructions
+
+You will submit a PDF to Gradescope for this individual assignment that includes:
+
+1.  the URL of the GitHub.com repository containing your toy/practice package in the Python programming language

@@ -1,0 +1,12 @@
+---
+title: "Find & label pull requests"
+---
+
+<!-- TODO 2026-27: placeholder. Write the instructions and the Gradescope submission. -->
+
+::: {.callout-note}
+Instructions are coming soon.
+:::
+
+In this individual assignment, you find pull requests and label each one as thoughtful and helpful, or not.
+It is worth 5% of your course grade.

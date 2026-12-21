@@ -32,7 +32,7 @@ In this milestone, you will:
 
 ### 1. Draft a team work contract
 
-Similar to what you did in DSCI 522, create a team-work contract. The contract should outline how you are committed to work together so that you are accountable to one another. Again, you may start with your team contract document from 522 and adapt it for your new team. **It is a fairly personal document and please do not push it into your public repositories.**
+Similar to what you did in DSCI 522, create a teamwork contract. The contract should outline how you are committed to work together so that you are accountable to one another. Start from the [teamwork contract template](../teamwork_contract/teamwork_contract.qmd), or from your team contract document from 522, and adapt it for your new team. Every team member also acknowledges the syllabus and its lab attendance policy in the contract. **It is a fairly personal document and please do not push it into your public repositories.**
 
 > In writing this, we recommend reflecting on what went well and what didn't go well in your last group project, and incorporating new ways of working in this team work contract to improve your group project experience this block.
 
@@ -86,7 +86,7 @@ You will submit a PDF to Gradescope for milestone 1 that includes:
 
 1.  the URL of your software package's GitHub.com repository
 2.  the URL of a GitHub release of your software package's GitHub.com repository
-3.  a copy of your teamwork contract
+3.  a copy of your [teamwork contract](../teamwork_contract/teamwork_contract.qmd) (`team-contract.pdf`)
 
 ### Creating a release on GitHub.com
 

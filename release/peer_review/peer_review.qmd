@@ -1,56 +1,106 @@
 ---
-title: "Peer review: Constructively reviewing packages"
+title: "Peer review"
+format:
+  html:
+    toc: true
+editor_options:
+  markdown:
+    wrap: sentence
 ---
 
-# Peer review: Constructively reviewing data analysis projects
+<!-- TODO 2026-27: the review repository and the reviewer assignments are best guesses
+     from last year's names. Create them (or fix these links) before releasing this page:
+     https://github.com/UBC-MDS-2026-27/software-review-2027
+     https://github.ubc.ca/mds-2026-27/lab-sections/blob/main/peer_review_block4_2026-27.csv -->
 
-In this assignment, you will get to practice peer review of a software package by reviewing a software package created by your classmates. You will be writing your review in an issue in [this repository](https://github.com/UBC-MDS/software-review-2025) for the package you were assigned to review. You will be evaluated on the thoughtfullness and usefullness of your feedback in the review.
+## Summary
 
-### Initiate a review request (as a team)
+You review **another team's Python package** and write your review in a GitHub issue.
+You are graded on how **specific and useful** your feedback is.
 
--   At the beginning of the week, each team must initiate a review request by opening an issue per software package in the [UBC-MDS/software-review-2025](https://github.com/UBC-MDS/software-review-2025) repository.
--   When opening the issue, fill in the issue template with the required information.
--   You can find the names of who was assigned to review your project [here](https://github.ubc.ca/mds-2024-25/lab-sections/blob/main/peer_review_block4_2024-25.csv).
+::: {.callout-important}
+Deadline: **TBD** (see [Deliverables](../../index.qmd#deliverables) in the syllabus).
+This is earlier than the Milestone 4 deadline, so each team has time to act on the feedback it receives.
+:::
 
-### Readings (individual)
+- [ ] As a team: open a review request for your own package
+- [ ] On your own: do the readings, then review the package you are assigned, using the pyOpenSci review template
+- [ ] Write at least 5 pieces of constructive feedback, with at least 2 unique ones (i.e., feedback that no other reviewer gave)
+- [ ] Submit your GitHub username and the link to your review on Gradescope
 
--   Read the Intro, Our Goals, Benefits for Package Authors, Package Scope (What we review)
-and Why Open Review Matters sections of the [About the pyOpenSci software peer review process chapter](https://www.pyopensci.org/software-peer-review/about/intro.html).
--   Read the PyOpenSci [Guide for Reviewers](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html).
+Afterwards, your team addresses some of the feedback it received: that part is in [Milestone 4](../milestone4/milestone4.qmd).
 
-### Reviewing (individual)
+## 1. Open a review request (as a team)
 
--   Once an issue is assigned to you, you can start your review. If nothing is assigned to you by the end of the lab, please contact the team whose package you are assigned to review.
--   Using the package-specific template below, review the package assigned to you and write your comprehensive review.
-    -   [Python](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html#peer-review-template)\
--   Other than checking the boxes in the template, we ask you to give at least 5-point constructive feedback in the `Review Comments` section. It is OK to have some overlap with the other person reviewing the package, but there should be **at least 2 points of constructive feedback unique to each review**.
--   We encourage discussion and conversation between the authors and reviewers in the issue.
--   Each team will get a chance to address your comments in milestone 4!
+Only **one person** on your team does this, at the beginning of the week:
 
-## Resources and guidelines to help you on your way
+1.  Go to [software-review-2027](https://github.com/UBC-MDS-2026-27/software-review-2027/issues/new/choose) and open a new issue for your package.
+2.  Fill in the issue template with the required information.
 
-Here are some example reviews for your reference. Look for `Package Review` in the conversation.
+The [reviewer assignments](https://github.ubc.ca/mds-2026-27/lab-sections/blob/main/peer_review_block4_2026-27.csv) show who reviews your package.
 
--   R package reviews
-    -   [opentripplanner](https://github.com/ropensci/software-review/issues/295)
-    -   [mapscanner](https://github.com/ropensci/software-review/issues/330)
+## 2. Readings (on your own)
+
+1.  Read the Intro, Our Goals, Benefits for Package Authors, Package Scope (What we review)
+    and Why Open Review Matters sections of the
+    [About the pyOpenSci software peer review process chapter](https://www.pyopensci.org/software-peer-review/about/intro.html).
+2.  Read the pyOpenSci [Guide for Reviewers](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html).
+
+## 3. Review a package (on your own)
+
+1.  Find the package you review in the [reviewer assignments](https://github.ubc.ca/mds-2026-27/lab-sections/blob/main/peer_review_block4_2026-27.csv),
+    then find that team's issue in [software-review-2027](https://github.com/UBC-MDS-2026-27/software-review-2027/issues).
+    If the team hasn't opened an issue by the end of the lab, contact them.
+2.  Read the package's `README` and documentation, install it and try it out,
+    and read the code and tests in its repository.
+3.  Write your review as a comment in their issue:
+    copy the [pyOpenSci peer review template](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html#peer-review-template) into your comment,
+    check the boxes, then write **at least 5 pieces of constructive feedback** under **Review Comments**.
+    Some overlap with the other reviewer is fine, but **at least 2 feedback must be unique ones (i.e., no other reviewer made the same comment)**.
+4.  If the team replies, answer them: discussion in the issue is welcome.
+
+::: {.callout-tip collapse="true"}
+## How to write a good review
+
+-   **Be concrete:** point to the exact function, file, line, test or sentence in the documentation, and suggest a fix.
+-   **Be empathetic:** write the feedback you would find useful on your own package.
+-   **Be constructive:** build on what works; avoid judgmental words.
+-   **Be kind:** only write what you would say face to face to a friend.
+-   **Use your own words.**
+:::
+
+::: {.callout-tip collapse="true"}
+## Example package reviews
+
+Look for `Package Review` in the conversation.
+
 -   Python package reviews
     -   [MovingPandas](https://github.com/pyOpenSci/software-review/issues/18)
     -   [erddapy](https://github.com/pyOpenSci/software-review/issues/1)
+-   R package reviews
+    -   [opentripplanner](https://github.com/ropensci/software-review/issues/295)
+    -   [mapscanner](https://github.com/ropensci/software-review/issues/330)
+:::
 
-Some more guidance when you write your reviews.
+## Submission instructions
 
--   Be concrete and specific: support your claims with evidence: provide an example or point to specific things when you write comments.
-
--   Be empathetic: when you write feedback, try to put yourself at the receiving end and think about what feedback would have been useful for you.
-
--   Be Constructive: Do not use evaluative or judgmental language; instead be constructive and help them build on their strengths.
-
--   Tone: Don't be mean. A good test to determine whether you are being mean or not is putting yourself or a close friend at the receiving end or imagining whether you can say it to them in a face-to-face conversation.
-
-## Submission Instructions
-
-You will submit a PDF to Gradescope for this peer review that includes:
+On Gradescope, enter (there is no PDF to upload):
 
 1.  your GitHub.com username
-2.  the URL of to the issue containing your peer review (ideally linked to your post)
+2.  the URL of the issue that contains your review (ideally a link to your comment)
+
+::: {.callout-tip collapse="true"}
+## Rubric
+
+You start at 100% and lose marks for each problem below.
+
+| Grade | Problem |
+|-------|---------|
+| -20%  | Did not submit GitHub username |
+| -80%  | The submission has no link to the GitHub issue |
+| -10%  | The review doesn't use the pyOpenSci review template |
+| -10%  | At least one comment is vague: it is hard to tell what is wrong or how to improve it |
+| -20%  | There are fewer than 5 review comments |
+| -20%  | Fewer than 2 comments are your own (the others repeat another reviewer) |
+| -20%  | At least two of your comments are very similar to each other |
+:::
