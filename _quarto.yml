@@ -3,6 +3,14 @@ project:
   output-dir: docs
 
 website:
+  title: "DSCI 524: Collaborative Software Development"
+  navbar:
+    right:
+      - href: https://ubc-dsci.github.io/reproducible-and-trustworthy-workflows-for-data-science/
+        text: Textbook
+      - icon: github
+        href: https://github.com/UBC-MDS/DSCI_524_collab-sw-dev
+        aria-label: "Course GitHub repository"
   sidebar:
     style: "docked"
     search: true
