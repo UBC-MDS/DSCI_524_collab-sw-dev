@@ -6,7 +6,7 @@ How to exploit practices from collaborative software development techniques in d
 
 <https://ubc-mds.github.io/DSCI_524_collab-sw-dev/>
 
-Authors: Tiffany A. Timbers, Varada Koltahar, Florencia D'Andrea, Daniel Chen
+Authors: Tiffany A. Timbers, Varada Kolhatkar, Florencia D'Andrea, Daniel Chen
 
 ## License:
 

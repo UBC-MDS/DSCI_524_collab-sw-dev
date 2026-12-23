@@ -38,7 +38,8 @@ and build new ways of working into this contract to improve your group project e
     This creates `team-contract.pdf` next to it.
     The template uses Quarto's built-in Typst format,
     so you do not need LaTeX installed.
-6.  Upload `team-contract.pdf` to Gradescope with your Milestone 1 submission.
+6.  Upload `team-contract.pdf` to Gradescope as its own submission,
+    separate from the rest of Milestone 1 (which you submit as URLs).
 
 ## Template
 
@@ -100,10 +101,10 @@ Meetings will be held [PLACE, OR ONLINE ON ...] at the following times:
 - [DAY]: [TIME]
 - [DAY]: [TIME] (if needed)
 
-The group will have a second formal meeting during the DSCI 524 lab on [DAY] at [TIME].
+The group will have an additional formal meeting during the DSCI 524 lab on [DAY] at [TIME].
 All members are expected to attend the meetings.
 If a member cannot make a meeting,
-written notice must be given 24 hours before the meeting to discuss alternative options.
+written notice must be given at least 24 hours before the meeting to discuss alternative options.
 
 ## Communication
 
@@ -127,7 +128,7 @@ Pull requests should be reviewed within [NUMBER] hours after creation.
 AND FOR WHAT KINDS OF TASKS.]
 Every team member is responsible for understanding and checking
 any code or text they submit, whether or not AI helped write it.
-Pull requests and GitHub issues are opened by team members, never by an AI agent or chat bot.
+Pull requests and GitHub issues are opened by team members, never by an AI agent or chatbot.
 We may use AI agents to help double-check the code before merging pull requests,
 but ultimately it is human reviewers who make the final decisions and merge the pull requests.
 
@@ -139,7 +140,7 @@ There are two roles team members will be responsible for each week:
     - Responsible for taking notes at the meetings and in-class lab sessions,
       and adding them as a GitHub issue.
     - Responsible for sharing all notes and in-class activities with teammates.
-2. Proof-reader:
+2. Proofreader:
     - Responsible for doing a final check of the submission before the deadline,
       to make sure all requirements are satisfied.
 
@@ -148,7 +149,7 @@ Roles will be rotated each week, so that each team member does each role at leas
 ## Deadlines
 
 Deadlines for individual items will be assigned during meetings.
-The proof-reader will review the work on [DAY]
+The proofreader will review the work on [DAY]
 and ensure that the final version is ready for submission,
 and will create the required GitHub release.
 
@@ -169,7 +170,7 @@ the [DSCI 524 syllabus](https://ubc-mds.github.io/DSCI_524_collab-sw-dev/),
 including its [lab attendance policy](https://ubc-mds.github.io/DSCI_524_collab-sw-dev/#policies):
 we are expected to attend 100% of our scheduled lab hours,
 and missing more than 20% of them without an academic concession
-means a maximum course grade of 67%.
+means a possible maximum course grade of 67%.
 
 | Team member     | Date   |
 |-----------------|--------|
