@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap-2d6878a0cbbbb92baba035c51c0899be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -317,7 +317,7 @@ window.Quarto = {
 <li>Write test cases and code iteratively</li>
 <li>Continue to manage issues professionally</li>
 </ol>
-<p>In the last milestone, you created your repository and outlined your package. In this milestone, you will first set up your package structure and empty functions with documentation, then focus on two things for your package: writing unit tests for your function specifications and writing the internal code for your functions. <strong>Recall that each team member should write at least one function and the unit tests for at least one function.</strong> <strong>By the end of this milestone, we should be able to install and use your package functions from GitHub</strong> (you do not need to publish your package on PyPI yet).</p>
+<p>In the last milestone, you created your repository and outlined your package. In this milestone, you will first set up your package structure and empty functions with documentation, then focus on two things for your package: writing unit tests for your function specifications and writing the internal code for your functions. <strong>Recall that each team member should write at least one function and the unit tests for at least one function.</strong> <strong>By the end of this milestone, we should be able to install and use your package functions from GitHub</strong> (you will publish it on TestPyPI in Milestone 3).</p>
 <p>You are also expected to continue to manage issues professionally using GitHub milestones and project boards. Before starting your work we encourage you to go through the bullet points below so that you can plan the milestone and assign tasks to individual team members. Note that your GitHub issues are one of the primary sources for us to see your work division and contribution.</p>
 </section>
 <section id="resources-to-help-you-on-your-way" class="level2">
@@ -331,6 +331,7 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="create-the-python-package-structure">1. Create the Python package structure</h3>
 <ul>
 <li><p>Create the project structure for your software package in the repository you created in <a href="../../release/milestone1/milestone1.html">Milestone 1</a>. There is a quickstart guide for setting up the structure for a Python project; you can find it <a href="https://py-pkgs-cookiecutter.readthedocs.io/en/latest/quickstart.html">here</a>. <strong>This time when you are asked whether to include GitHub Actions, say yes! In particular, choose <code>ci+cd</code>.</strong></p></li>
+<li><p>When the cookiecutter asks for your package name, pick one that is not already taken on <a href="https://test.pypi.org/">TestPyPI</a>, where you will publish your package in Milestone 3: search for it there first.</p></li>
 <li><p>During project creation, you will be prompted to pick a license and for now choose the MIT license. You may change it later when you learn more about licenses.</p></li>
 <li><p>The cookiecutter creates a new folder with its own <code>README.md</code>, <code>CONTRIBUTING.md</code> and <code>CONDUCT.md</code>. Run it outside your repository, then copy everything it generates into your repository, including hidden files and folders such as <code>.github/</code>, <code>.gitignore</code> and <code>.readthedocs.yml</code>. Keep the <code>README.md</code>, <code>CONTRIBUTING.md</code> and <code>CONDUCT.md</code> you wrote in Milestone 1.</p></li>
 </ul>

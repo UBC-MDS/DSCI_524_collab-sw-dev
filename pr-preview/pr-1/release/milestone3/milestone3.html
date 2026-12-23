@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap-2d6878a0cbbbb92baba035c51c0899be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -308,7 +308,12 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="set-up-github-actions-workflows-for-continuous-deployment" class="level3">
 <h3 class="anchored" data-anchor-id="set-up-github-actions-workflows-for-continuous-deployment">2. Set up GitHub Actions workflows for continuous deployment</h3>
-<p>Set up GitHub Actions workflows so that the package is built and published to PyPI when pull requests are accepted to the main branch. The workflow should also use semantic versioning to automatically version the published releases. For Python we recommend using the <a href="https://github.com/py-pkgs/py-pkgs-cookiecutter/blob/main/%7B%7B%20cookiecutter.__package_slug%20%7D%7D/.github/workflows/ci-cd.yml"><code>ci-cd.yml</code> file</a> from the <code>py-pkgs-cookiecutter</code> repository.</p>
+<p>Set up GitHub Actions workflows so that the package is built and published to <a href="https://test.pypi.org/">TestPyPI</a> when pull requests are accepted to the main branch. The workflow should also use semantic versioning to automatically version the published releases. For Python we recommend using the <a href="https://github.com/py-pkgs/py-pkgs-cookiecutter/blob/main/%7B%7B%20cookiecutter.__package_slug%20%7D%7D/.github/workflows/ci-cd.yml"><code>ci-cd.yml</code> file</a> from the <code>py-pkgs-cookiecutter</code> repository.</p>
+<p><strong>Publish to TestPyPI only, not PyPI.</strong> Course projects should not take up names on the real Python Package Index. The cookiecutter’s <code>ci-cd.yml</code> publishes to TestPyPI first and then to PyPI, so:</p>
+<ul>
+<li>delete its <code>Publish to PyPI</code> step, and keep the <code>Publish to TestPyPI</code> and <code>Test install from TestPyPI</code> steps;</li>
+<li>create a <a href="https://test.pypi.org/account/register/">TestPyPI account</a> and an API token, and save the token in your repository as a secret named <code>TEST_PYPI_API_TOKEN</code> (<a href="https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#creating-secrets-for-a-repository">how to create a repository secret</a>), which is the name the workflow uses.</li>
+</ul>
 </section>
 <section id="choose-a-suitable-license-for-your-package-and-justify-your-choice" class="level3">
 <h3 class="anchored" data-anchor-id="choose-a-suitable-license-for-your-package-and-justify-your-choice">3. Choose a suitable license for your package and justify your choice</h3>
@@ -326,6 +331,7 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li>the URL of your project’s GitHub.com repository</li>
 <li>the URL of a GitHub release of your project’s GitHub.com repository</li>
+<li>the URL of your package on TestPyPI</li>
 <li>the URL of the GitHub issue where you discuss the license for your package</li>
 </ol>
 </section>

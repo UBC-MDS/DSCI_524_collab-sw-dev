@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap-2d6878a0cbbbb92baba035c51c0899be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -296,7 +296,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <section id="write-and-publish-the-package-level-documentation" class="level3">
 <h3 class="anchored" data-anchor-id="write-and-publish-the-package-level-documentation">1. Write and publish the package-level documentation</h3>
-<p>Your package-level documentation should be very clear and polished by the end of this milestone. It should include a vignette (i.e., an article/tutorial) demonstrating how to use all your package functions on a more real-life example than the examples in the function documentation. There should be a clear and well-written narrative to go along with the code examples in the vignette. Essentially, this documentation should enable any user with minimal expertise to be able to run your package functions and play around with them.</p>
+<p>Your package-level documentation should be very clear and polished by the end of this milestone. It should include a vignette (i.e., an article/tutorial) demonstrating how to use all your package functions on a more real-life example than the examples in the function documentation. There should be a clear and well-written narrative to go along with the code examples in the vignette. Essentially, this documentation should enable any user with minimal expertise to be able to run your package functions and play around with them. Because your package is on TestPyPI rather than PyPI, show how to install it from there, for example <code>pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ yourpackage</code> (the extra index lets <code>pip</code> get your package’s dependencies from PyPI).</p>
 <p>This documentation should be published to a website, using the tools most appropriate for the programming language you wrote your code in. For Python, all function documentation should be rendered using the <code>napoleon</code> Sphinx extension and readable on <a href="https://about.readthedocs.com/?ref=readthedocs.com">Read the Docs</a>. Your vignette should be a Jupyter notebook in the <code>docs</code> folder.</p>
 <p>Here are some examples of good vignettes/tutorials:</p>
 <ul>
