@@ -53,7 +53,7 @@ The [reviewer assignments](https://github.ubc.ca/mds-2026-27/lab-sections/blob/m
     If the team hasn't opened an issue by the end of the lab, contact them.
 2.  Review the team's **Milestone 3 release** (the latest GitHub release in their repository),
     so every reviewer sees the same version.
-    Read its `README` and docstrings, install it and try it out,
+    Read its `README` and docstrings, install that version from TestPyPI and try it out,
     and read the code, tests and continuous integration workflows.
 3.  Write your review as a comment in their issue:
     copy the [pyOpenSci peer review template](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html#peer-review-template) into your comment,

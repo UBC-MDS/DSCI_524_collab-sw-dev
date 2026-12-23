@@ -35,7 +35,12 @@ These workflows should run on every push to any branch. We highly recommend usin
 
 ### 2. Set up GitHub Actions workflows for continuous deployment
 
-Set up GitHub Actions workflows so that the package is built and published to PyPI when pull requests are accepted to the main branch. The workflow should also use semantic versioning to automatically version the published releases. For Python we recommend using the [`ci-cd.yml` file](https://github.com/py-pkgs/py-pkgs-cookiecutter/blob/main/%7B%7B%20cookiecutter.__package_slug%20%7D%7D/.github/workflows/ci-cd.yml) from the `py-pkgs-cookiecutter` repository.
+Set up GitHub Actions workflows so that the package is built and published to [TestPyPI](https://test.pypi.org/) when pull requests are accepted to the main branch. The workflow should also use semantic versioning to automatically version the published releases. For Python we recommend using the [`ci-cd.yml` file](https://github.com/py-pkgs/py-pkgs-cookiecutter/blob/main/%7B%7B%20cookiecutter.__package_slug%20%7D%7D/.github/workflows/ci-cd.yml) from the `py-pkgs-cookiecutter` repository.
+
+**Publish to TestPyPI only, not PyPI.** Course projects should not take up names on the real Python Package Index. The cookiecutter's `ci-cd.yml` publishes to TestPyPI first and then to PyPI, so:
+
+-   delete its `Publish to PyPI` step, and keep the `Publish to TestPyPI` and `Test install from TestPyPI` steps;
+-   create a [TestPyPI account](https://test.pypi.org/account/register/) and an API token, and save the token in your repository as a secret named `TEST_PYPI_API_TOKEN` ([how to create a repository secret](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#creating-secrets-for-a-repository)), which is the name the workflow uses.
 
 ### 3. Choose a suitable license for your package and justify your choice
 
@@ -53,7 +58,8 @@ On Gradescope, enter (there is no PDF to upload):
 
 1.  the URL of your project's GitHub.com repository
 2.  the URL of a GitHub release of your project's GitHub.com repository
-3.  the URL of the GitHub issue where you discuss the license for your package
+3.  the URL of your package on TestPyPI
+4.  the URL of the GitHub issue where you discuss the license for your package
 
 ## Expectations
 

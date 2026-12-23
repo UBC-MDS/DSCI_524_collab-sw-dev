@@ -17,7 +17,7 @@ In this milestone, you will:
 3.  Write test cases and code iteratively
 4.  Continue to manage issues professionally
 
-In the last milestone, you created your repository and outlined your package. In this milestone, you will first set up your package structure and empty functions with documentation, then focus on two things for your package: writing unit tests for your function specifications and writing the internal code for your functions. **Recall that each team member should write at least one function and the unit tests for at least one function.** **By the end of this milestone, we should be able to install and use your package functions from GitHub** (you do not need to publish your package on PyPI yet).
+In the last milestone, you created your repository and outlined your package. In this milestone, you will first set up your package structure and empty functions with documentation, then focus on two things for your package: writing unit tests for your function specifications and writing the internal code for your functions. **Recall that each team member should write at least one function and the unit tests for at least one function.** **By the end of this milestone, we should be able to install and use your package functions from GitHub** (you will publish it on TestPyPI in Milestone 3).
 
 You are also expected to continue to manage issues professionally using GitHub milestones and project boards. Before starting your work we encourage you to go through the bullet points below so that you can plan the milestone and assign tasks to individual team members. Note that your GitHub issues are one of the primary sources for us to see your work division and contribution.
 
@@ -30,6 +30,8 @@ You are also expected to continue to manage issues professionally using GitHub m
 ### 1. Create the Python package structure
 
 -   Create the project structure for your software package in the repository you created in [Milestone 1](../milestone1/milestone1.qmd). There is a quickstart guide for setting up the structure for a Python project; you can find it [here](https://py-pkgs-cookiecutter.readthedocs.io/en/latest/quickstart.html). **This time when you are asked whether to include GitHub Actions, say yes! In particular, choose `ci+cd`.**
+
+-   When the cookiecutter asks for your package name, pick one that is not already taken on [TestPyPI](https://test.pypi.org/), where you will publish your package in Milestone 3: search for it there first.
 
 -   During project creation, you will be prompted to pick a license and for now choose the MIT license. You may change it later when you learn more about licenses.
 
